@@ -105,11 +105,11 @@
             width: 100%;
             aspect-ratio: 16 / 10;
             min-height: 690px;
-            background: url('images/2026/story-open-book-blank.png') center / 100% 100% no-repeat;
+            background: url('images/opt/story-open-book-blank.webp') center / 100% 100% no-repeat;
             filter: drop-shadow(0 18px 25px rgba(82, 61, 38, .13));
         }
         .book-spread.is-content-spread {
-            background-image: url('images/2026/story-open-book-no-flowers.png');
+            background-image: url('images/opt/story-open-book-no-flowers.webp');
         }
         .book-page-grid {
             position: absolute;
@@ -462,7 +462,7 @@
                 justify-content: center;
                 text-align: center;
                 padding: 10% 9%;
-                background-image: url('images/2026/story-title-page-floral-clean.jpg');
+                background-image: url('images/opt/story-title-page-floral-clean.webp');
                 background-size: cover;
                 background-position: center;
             }
@@ -623,7 +623,7 @@
                     </div>
                 </div>
                 <div class="desktop-closing-cover" aria-hidden="true">
-                    <img src="images/2026/story-book-cover-cropped.jpg" alt="">
+                    <img src="images/opt/story-book-cover-cropped.webp" alt="">
                 </div>
             </div>
             <nav class="story-pagination desktop-flip-pagination" aria-label="物語の章へ移動" hidden>
@@ -633,7 +633,7 @@
         </section>
         <section class="story-view" id="storyCover" aria-label="物語の表紙">
             <button class="book-cover-button" type="button" data-story-target="chapter2" aria-label="本を開いて第2章を読む">
-                <img class="book-cover-image" src="images/2026/story-book-cover-cropped.jpg" alt="この宿の、未来に向けた物語と金文字で記された革張りの本の表紙">
+                <img class="book-cover-image" src="images/opt/story-book-cover-cropped.webp" alt="この宿の、未来に向けた物語と金文字で記された革張りの本の表紙">
             </button>
         </section>
 
@@ -721,11 +721,7 @@
         <a href="index.html" class="back-link">← ホームに戻る</a>
     </main>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/swiper/8.4.5/swiper-bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/zoom/lg-zoom.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script src="assets/js/page-flip.browser.js"></script>
     <script>
         // ヘッダーの透明化とスクロール時の表示/非表示
@@ -776,7 +772,7 @@
             cover.className = 'flip-page flip-cover';
             cover.dataset.density = 'hard';
             const coverImage = document.createElement('img');
-            coverImage.src = 'images/2026/story-book-cover-cropped.jpg';
+            coverImage.src = 'images/opt/story-book-cover-cropped.webp';
             coverImage.alt = 'この宿の、未来に向けた物語';
             cover.appendChild(coverImage);
             flipbook.appendChild(cover);
