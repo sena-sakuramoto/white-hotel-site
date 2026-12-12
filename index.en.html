@@ -25,10 +25,9 @@
     <link rel="canonical" href="https://white-hotel.archi-prisma.co.jp/index.en.html">
     <link rel="alternate" hreflang="ja" href="https://white-hotel.archi-prisma.co.jp/index.html">
     <link rel="alternate" hreflang="en" href="https://white-hotel.archi-prisma.co.jp/index.en.html">
-    <link rel="preload" href="./images/logo_white hotel kamakura.png" as="image">
-    <link rel="icon" type="image/png" href="./images/logo_white hotel kamakura.png">
-    <link rel="apple-touch-icon" href="./images/logo_white hotel kamakura.png">
-    <link rel="preload" href="movies/hero-video_.mp4" as="video" type="video/mp4">
+    <link rel="preload" href="images/opt/hero-poster.webp" as="image" type="image/webp">
+    <link rel="icon" type="image/png" href="images/opt/favicon-64.png">
+    <link rel="apple-touch-icon" href="images/opt/apple-touch-icon.png">
     
     <link rel="preload" href="style.css?v=20260721-4" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="style.css?v=20260721-4"></noscript>
@@ -57,7 +56,7 @@
 
     <div class="page-loader" id="pageLoader">
         <div class="loader-content">
-            <img src="./images/logo_white hotel kamakura.png" alt="White Hotel Kamakura Logo" class="loader-logo-image">
+            <img src="images/opt/logo.webp" alt="White Hotel Kamakura Logo" class="loader-logo-image" width="40" height="40" decoding="async">
             <div class="loader-bar">
                 <div class="loader-progress"></div>
             </div>
@@ -78,7 +77,7 @@
         <div class="container">
             <div class="header-content">
                 <a href="#home" class="logo">
-                    <img src="./images/logo_white hotel kamakura.png" alt="White Hotel Kamakura Logo" class="header-logo">
+                    <img src="images/opt/logo.webp" alt="White Hotel Kamakura Logo" class="header-logo" width="40" height="40" decoding="async">
                     <span class="logo-text">White Hotel</span>
                 </a>
                 <nav class="nav-menu">
@@ -124,9 +123,8 @@
 
     <main>
         <section id="home" class="hero">
-            <video class="hero-video" autoplay loop muted playsinline preload="metadata" loading="eager">
-                <source src="movies/hero-video_.mp4" type="video/mp4">
-                <source src="movies/IMG_3587.MOV" type="video/quicktime">
+            <video class="hero-video" autoplay loop muted playsinline preload="none" poster="images/opt/hero-poster.webp">
+                <source data-src="movies/hero-video-opt.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
             <div class="hero-bg"></div>
@@ -452,8 +450,8 @@
                         <!-- Most viral video first -->
                         <div class="tiktok-video-card featured">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7526877420364958994" 
-                                        frameborder="0" 
+                                <iframe data-tiktok-auto="https://www.tiktok.com/embed/v2/7526877420364958994" title="TikTok video"
+                                        frameborder="0" scrolling="no"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                         allowfullscreen></iframe>
                             </div>
@@ -466,8 +464,8 @@
                         <!-- Other videos -->
                         <div class="tiktok-video-card">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7525082268935687431" 
-                                        frameborder="0" 
+                                <iframe data-tiktok-auto="https://www.tiktok.com/embed/v2/7525082268935687431" title="TikTok video"
+                                        frameborder="0" scrolling="no"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                         allowfullscreen></iframe>
                             </div>
@@ -475,109 +473,120 @@
                         
                         <div class="tiktok-video-card">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7525393693780544775" 
-                                        frameborder="0" 
+                                <iframe data-tiktok-auto="https://www.tiktok.com/embed/v2/7525393693780544775" title="TikTok video"
+                                        frameborder="0" scrolling="no"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                         allowfullscreen></iframe>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7525801024620072200">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7525801024620072200" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7526151171837414664">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7526151171837414664" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7526531604164939015">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7526531604164939015" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7527253219790146823">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7527253219790146823" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7527617694695263506">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7527617694695263506" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7527994560195136786">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7527994560195136786" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7528368445256191250">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7528368445256191250" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7528736437915733266">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7528736437915733266" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7529474503512984839">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7529474503512984839" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7530970064183364882">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7530970064183364882" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                         
-                        <div class="tiktok-video-card">
+                        <div class="tiktok-video-card" data-tiktok-src="https://www.tiktok.com/embed/v2/7531711592140983559">
                             <div class="video-embed">
-                                <iframe src="https://www.tiktok.com/embed/7531711592140983559" 
-                                        frameborder="0" 
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                        allowfullscreen></iframe>
+                                <div class="tiktok-placeholder" onclick="loadTikTok(this)">
+                                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; background: #f0f0f0; border-radius: 12px; cursor: pointer; color: #666;">
+                                        <span>📱 Load TikTok</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -613,7 +622,7 @@
                     <!-- Room A -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="100">
                         <div class="room-card-image gallery-trigger" data-room="a">
-                            <img src="images/2026/room-a.png" alt="Room A with floral decoration" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-a.webp" alt="Room A with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -636,7 +645,7 @@
                     <!-- Room B -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="200">
                         <div class="room-card-image gallery-trigger" data-room="b">
-                            <img src="images/2026/room-b.png" alt="Room B with floral decoration" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-b.webp" alt="Room B with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -659,7 +668,7 @@
                     <!-- Room C -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="300">
                         <div class="room-card-image gallery-trigger" data-room="c">
-                            <img src="images/2026/room-c.png" alt="Room C with floral decoration" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-c.webp" alt="Room C with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -682,7 +691,7 @@
                     <!-- Room D -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="400">
                         <div class="room-card-image gallery-trigger" data-room="d">
-                            <img src="images/2026/room-d.png" alt="Room D with floral decoration" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-d.webp" alt="Room D with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -710,7 +719,7 @@
                         <h3 class="floor-guide-title">Floor Guide</h3>
                         <p class="floor-guide-subtitle">Room locations and shared facilities guide</p>
                         <div class="floor-guide-wrapper">
-                            <img src="images/floor guide.png" alt="White Hotel Kamakura Floor Guide" class="floor-guide-image" onclick="openFloorGuide()">
+                            <img src="images/opt/floor-guide.webp" alt="White Hotel Kamakura Floor Guide" class="floor-guide-image" loading="lazy" decoding="async" onclick="openFloorGuide()">
                             <div class="floor-guide-overlay">
                                 <svg class="expand-icon" viewBox="0 0 24 24">
                                     <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
@@ -733,8 +742,8 @@
                 </div>
                 <div class="service-card" data-aos="fade-up" style="max-width:900px;margin:0 auto;">
                     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.5rem;">
-                        <img src="images/2026/flower-shop.jpg" alt="Flower shop inside White Hotel Kamakura" loading="lazy" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
-                        <img src="images/2026/flower-display.jpg" alt="Dried flower display" loading="lazy" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
+                        <img src="images/opt/flower-shop.webp" alt="Flower shop inside White Hotel Kamakura" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
+                        <img src="images/opt/flower-display.webp" alt="Dried flower display" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
                     </div>
                     <div class="service-card-content"><h3 class="service-card-title">Art Flower Shop Hanakishu</h3><p class="service-card-description home-flower-description"><span>The flower shop welcomes hotel guests, local residents, and visitors to Kamakura.</span><span>Seasonal flowers are also incorporated throughout the guest rooms and shared spaces.</span></p><p class="home-flower-action"><a href="flower-shop.html" class="btn btn-primary">Learn more about the flower shop</a></p></div>
                 </div>
@@ -892,40 +901,40 @@
                                 <div class="reviews-gallery" id="reviewsGallery">
                                     <!-- Handwritten review images -->
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/IMG_3622.JPG" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-00.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_01.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-01.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_02.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-02.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_03.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-03.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_04.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-04.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_05.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-05.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_06.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-06.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_07.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-07.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_08.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-08.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_09.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-09.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_10.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-10.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/みんなの声/この健物の良いところ_ページ_11.png" alt="Guest Review" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/review-11.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
                                     </div>
                                 </div>
                             </div>
@@ -986,9 +995,9 @@
 
                 <div class="gallery-grid" id="lightgallery">
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="100">
-                      <a href="./images/旅のアルバム/エントランス1.jpg"
+                      <a href="images/opt/album-entrance1.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/エントランス1.jpg')">
+                          data-bg="images/opt/album-entrance1.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -999,9 +1008,9 @@
                       </div>
                     </div>
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="200">
-                      <a href="./images/旅のアルバム/エントランス2.jpg"
+                      <a href="images/opt/album-entrance2.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/エントランス2.jpg')">
+                          data-bg="images/opt/album-entrance2.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -1012,9 +1021,9 @@
                       </div>
                     </div>
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="400">
-                      <a href="./images/旅のアルバム/アメニティ.jpg"
+                      <a href="images/opt/album-amenity.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/アメニティ.jpg')">
+                          data-bg="images/opt/album-amenity.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -1025,9 +1034,9 @@
                       </div>
                     </div>
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="500">
-                      <a href="./images/旅のアルバム/お風呂.jpg"
+                      <a href="images/opt/album-bath.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/お風呂.jpg')">
+                          data-bg="images/opt/album-bath.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -1038,9 +1047,9 @@
                       </div>
                     </div>
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="700">
-                      <a href="./images/旅のアルバム/ドライヤー.jpg"
+                      <a href="images/opt/album-dryer.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/ドライヤー.jpg')">
+                          data-bg="images/opt/album-dryer.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -1051,9 +1060,9 @@
                       </div>
                     </div>
                     <div class="gallery-item-container" data-aos="zoom-in" data-aos-delay="800">
-                      <a href="./images/旅のアルバム/洗面所.jpg"
+                      <a href="images/opt/album-washroom.webp"
                           class="gallery-item"
-                          style="background-image: url('./images/旅のアルバム/洗面所.jpg')">
+                          data-bg="images/opt/album-washroom.webp">
                         <div class="gallery-overlay">
                           <svg><use xlink:href="#icon-expand"/></svg>
                         </div>
@@ -1125,7 +1134,7 @@
     <div class="floor-guide-lightbox" id="floorGuideLightbox" onclick="closeFloorGuide()">
         <div class="floor-guide-lightbox-content">
             <button class="floor-guide-close" onclick="closeFloorGuide()">&times;</button>
-            <img src="images/floor guide.png" alt="White Hotel Kamakura Floor Guide">
+            <img data-src="images/opt/floor-guide.webp" alt="White Hotel Kamakura Floor Guide">
         </div>
     </div>
 
@@ -1172,7 +1181,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-logo-group">
-                        <img src="./images/logo_white hotel kamakura.png" alt="White Hotel Kamakura Logo" class="footer-logo-image">
+                        <img src="images/opt/logo.webp" alt="White Hotel Kamakura Logo" class="footer-logo-image" width="40" height="40" loading="lazy" decoding="async">
                         <h3 class="footer-logo-text">White Hotel Kamakura</h3>
                     </div>
                     <p>2-20 Onarimachi, Kamakura, Kanagawa 248-0012</p>
@@ -1224,6 +1233,86 @@
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/zoom/lg-zoom.min.js"></script>
 
     <script>
+        function loadTikTok(placeholder) {
+            const card = placeholder.closest('.tiktok-video-card');
+            const src = card && card.getAttribute('data-tiktok-src');
+            if (src) {
+                const iframe = document.createElement('iframe');
+                iframe.src = src;
+                iframe.title = 'TikTok video';
+                iframe.width = '100%';
+                iframe.height = '100%';
+                iframe.frameBorder = '0';
+                iframe.scrolling = 'no';
+                iframe.allowFullscreen = true;
+                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                iframe.style.borderRadius = '12px';
+                placeholder.parentNode.replaceChild(iframe, placeholder);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.querySelector('.hero-video');
+            if (video && !(navigator.connection && navigator.connection.saveData)) {
+                const startHeroVideo = () => {
+                    const source = video.querySelector('source[data-src]');
+                    if (source && !source.getAttribute('src')) {
+                        source.src = source.dataset.src;
+                    }
+                    video.load();
+                    const playPromise = video.play();
+                    if (playPromise && typeof playPromise.catch === 'function') {
+                        playPromise.catch(() => {});
+                    }
+                };
+                requestAnimationFrame(() => setTimeout(startHeroVideo, 150));
+            }
+
+            const tiktokSection = document.getElementById('tiktok-videos');
+            if (tiktokSection) {
+                const loadInitialTikToks = () => {
+                    tiktokSection.querySelectorAll('iframe[data-tiktok-auto]').forEach((el) => {
+                        if (!el.getAttribute('src')) {
+                            el.src = el.dataset.tiktokAuto;
+                        }
+                    });
+                };
+                if ('IntersectionObserver' in window) {
+                    const ttObserver = new IntersectionObserver((entries) => {
+                        if (entries.some((e) => e.isIntersecting)) {
+                            loadInitialTikToks();
+                            ttObserver.disconnect();
+                        }
+                    }, { rootMargin: '350px 0px' });
+                    ttObserver.observe(tiktokSection);
+                } else {
+                    loadInitialTikToks();
+                }
+            }
+
+            const albumGrid = document.getElementById('lightgallery');
+            if (albumGrid) {
+                const loadAlbumImages = () => {
+                    albumGrid.querySelectorAll('[data-bg]').forEach((el) => {
+                        if (!el.style.backgroundImage) {
+                            el.style.backgroundImage = `url('${el.dataset.bg}')`;
+                        }
+                    });
+                };
+                if ('IntersectionObserver' in window) {
+                    const bgObserver = new IntersectionObserver((entries) => {
+                        if (entries.some((e) => e.isIntersecting)) {
+                            loadAlbumImages();
+                            bgObserver.disconnect();
+                        }
+                    }, { rootMargin: '400px 0px' });
+                    bgObserver.observe(albumGrid);
+                } else {
+                    loadAlbumImages();
+                }
+            }
+        });
+
         // Apple-like smooth scroll navigation for reviews
         function scrollReviews(direction) {
             const container = document.getElementById('reviewsContainer');
@@ -1285,18 +1374,18 @@
 
         // Review images array for navigation
         const reviewImages = [
-            'images/みんなの声/IMG_3622.JPG',
-            'images/みんなの声/この健物の良いところ_ページ_01.png',
-            'images/みんなの声/この健物の良いところ_ページ_02.png',
-            'images/みんなの声/この健物の良いところ_ページ_03.png',
-            'images/みんなの声/この健物の良いところ_ページ_04.png',
-            'images/みんなの声/この健物の良いところ_ページ_05.png',
-            'images/みんなの声/この健物の良いところ_ページ_06.png',
-            'images/みんなの声/この健物の良いところ_ページ_07.png',
-            'images/みんなの声/この健物の良いところ_ページ_08.png',
-            'images/みんなの声/この健物の良いところ_ページ_09.png',
-            'images/みんなの声/この健物の良いところ_ページ_10.png',
-            'images/みんなの声/この健物の良いところ_ページ_11.png'
+            'images/opt/reviews/review-00.webp',
+            'images/opt/reviews/review-01.webp',
+            'images/opt/reviews/review-02.webp',
+            'images/opt/reviews/review-03.webp',
+            'images/opt/reviews/review-04.webp',
+            'images/opt/reviews/review-05.webp',
+            'images/opt/reviews/review-06.webp',
+            'images/opt/reviews/review-07.webp',
+            'images/opt/reviews/review-08.webp',
+            'images/opt/reviews/review-09.webp',
+            'images/opt/reviews/review-10.webp',
+            'images/opt/reviews/review-11.webp'
         ];
         let currentImageIndex = 0;
 
@@ -1307,10 +1396,10 @@
             const lightboxImage = document.getElementById('lightboxImage');
             
             if (lightbox && lightboxImage) {
-                // Find current image index
-                currentImageIndex = reviewImages.indexOf(imageSrc);
+                const foundIdx = reviewImages.findIndex(p => imageSrc.endsWith(p));
+                currentImageIndex = foundIdx !== -1 ? foundIdx : 0;
                 
-                lightboxImage.src = imageSrc;
+                lightboxImage.src = reviewImages[currentImageIndex];
                 lightbox.classList.add('active');
                 document.body.style.overflow = 'hidden';
                 
@@ -1876,14 +1965,16 @@
         function initializeLibraries() {
             // AOS
             try {
-                if (typeof AOS !== 'undefined') {
+                if (typeof AOS !== 'undefined' && !window.aosInitialized) {
                     AOS.init({ duration: 800, easing: 'ease-out-quart', once: true });
+                    window.aosInitialized = true;
                 }
             } catch (e) { console.error("AOS initialization failed:", e); }
 
             // Swiper Carousel (Reviews)
             try {
-                if (typeof Swiper !== 'undefined' && document.querySelector('.reviews-carousel')) {
+                if (typeof Swiper !== 'undefined' && !window._reviewsSwiperInitialized && document.querySelector('.reviews-carousel')) {
+                    window._reviewsSwiperInitialized = true;
                     new Swiper('.reviews-carousel', {
                         slidesPerView: 1,
                         spaceBetween: 30,
@@ -1906,7 +1997,8 @@
 
             // LightGallery for Rooms
             try {
-                if (typeof Swiper !== 'undefined' && document.getElementById('instagram-swiper')) {
+                if (typeof Swiper !== 'undefined' && !window._igSwiperInitialized && document.getElementById('instagram-swiper')) {
+                    window._igSwiperInitialized = true;
                     // Function to wait for the Instagram embed script to load
                     const waitForInstagramEmbed = (callback) => {
                         if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === 'function') {
@@ -1976,54 +2068,68 @@
             }
 
             // LightGallery for Rooms
-            const galleryTriggers = document.querySelectorAll('.gallery-trigger');
-            galleryTriggers.forEach(trigger => {
-                trigger.addEventListener('click', () => {
-                    const room = trigger.dataset.room;
-                    let items = [];
-                    switch (room) {
-                        case 'a':
-                            items = [
-                                { src: 'images/2026/room-a.png', thumb: 'images/2026/room-a.png', subHtml: '<h4>Room A</h4>' }
-                            ];
-                            break;
-                        case 'b':
-                            items = [
-                                { src: 'images/2026/room-b.png', thumb: 'images/2026/room-b.png', subHtml: '<h4>Room B</h4>' }
-                            ];
-                            break;
-                        case 'c':
-                            items = [
-                                { src: 'images/2026/room-c.png', thumb: 'images/2026/room-c.png', subHtml: '<h4>Room C</h4>' }
-                            ];
-                            break;
-                        case 'd':
-                            items = [
-                                { src: 'images/2026/room-d.png', thumb: 'images/2026/room-d.png', subHtml: '<h4>Room D</h4>' }
-                            ];
-                            break;
-                    }
-
-                    const galleryContainer = document.createElement('div');
-                    
-                    const dynamicGallery = lightGallery(galleryContainer, {
-                        dynamic: true,
-                        plugins: [lgZoom, lgThumbnail],
-                        dynamicEl: items,
-                        download: false,
-                        mobileSettings: {
-                            controls: true,
-                            showCloseIcon: true,
-                            download: false,
+            if (typeof lightGallery !== 'undefined' && !window._roomTriggersInitialized) {
+                window._roomTriggersInitialized = true;
+                const galleryTriggers = document.querySelectorAll('.gallery-trigger');
+                galleryTriggers.forEach(trigger => {
+                    trigger.addEventListener('click', () => {
+                        const room = trigger.dataset.room;
+                        let items = [];
+                        switch (room) {
+                            case 'a':
+                                items = [
+                                    { src: 'images/opt/room-a.webp', thumb: 'images/opt/room-a.webp', subHtml: '<h4>Room A</h4>' }
+                                ];
+                                break;
+                            case 'b':
+                                items = [
+                                    { src: 'images/opt/room-b.webp', thumb: 'images/opt/room-b.webp', subHtml: '<h4>Room B</h4>' }
+                                ];
+                                break;
+                            case 'c':
+                                items = [
+                                    { src: 'images/opt/room-c.webp', thumb: 'images/opt/room-c.webp', subHtml: '<h4>Room C</h4>' }
+                                ];
+                                break;
+                            case 'd':
+                                items = [
+                                    { src: 'images/opt/room-d.webp', thumb: 'images/opt/room-d.webp', subHtml: '<h4>Room D</h4>' }
+                                ];
+                                break;
                         }
+
+                        const galleryContainer = document.createElement('div');
+                        
+                        const dynamicGallery = lightGallery(galleryContainer, {
+                            dynamic: true,
+                            plugins: [lgZoom, lgThumbnail],
+                            dynamicEl: items,
+                            download: false,
+                            mobileSettings: {
+                                controls: true,
+                                showCloseIcon: true,
+                                download: false,
+                            }
+                        });
+                        dynamicGallery.openGallery();
                     });
-                    dynamicGallery.openGallery();
                 });
-            });
+            }
+
+            // LightGallery for Travel Album
+            const albumGalleryEl = document.getElementById('lightgallery');
+            if (typeof lightGallery !== 'undefined' && albumGalleryEl && !window._albumGalleryInitialized) {
+                window._albumGalleryInitialized = true;
+                lightGallery(albumGalleryEl, {
+                    selector: '.gallery-item',
+                    download: false
+                });
+            }
         }
 
         // --- Application execution ---
         document.addEventListener('DOMContentLoaded', initializeApp);
+        document.addEventListener('DOMContentLoaded', initializeLibraries);
         window.addEventListener('load', initializeLibraries);
 
         // Mobile touch support for review images
@@ -2059,6 +2165,10 @@
         function openFloorGuide() {
             const lightbox = document.getElementById('floorGuideLightbox');
             if (lightbox) {
+                const img = lightbox.querySelector('img[data-src]');
+                if (img && !img.getAttribute('src')) {
+                    img.src = img.dataset.src;
+                }
                 lightbox.classList.add('active');
                 document.body.style.overflow = 'hidden';
             }
