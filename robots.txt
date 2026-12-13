@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://white-hotel.archi-prisma.co.jp/sitemap.xml

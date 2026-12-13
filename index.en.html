@@ -11,6 +11,8 @@
       gtag('config', 'G-6HLY44XNBP');
     </script>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>White Hotel Kamakura | A small inn with flowers, 2 minutes from Kamakura Station</title>
     <meta name="description" content="A small inn where the memory of a historic building meets the quiet presence of flowers, supported by young architects and a floral expert.">
@@ -34,7 +36,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
 
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
 </head>
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
@@ -68,7 +70,7 @@
             <h3 class="modal-header" id="modalTitle"></h3>
             <div class="modal-body" id="modalMessage"></div>
             <div class="modal-footer" id="modalFooter">
-                <button class="btn modal-close-btn" onclick="closeModal()">Close</button>
+                <button type="button" class="btn modal-close-btn">Close</button>
             </div>
         </div>
     </div>
@@ -91,7 +93,7 @@
                     <a href="flower-shop.html" class="nav-link">Flowers</a>
                     <a href="blog.en.html" class="nav-link">Blog</a>
                     <a href="sponsor.en.html" class="nav-link">Sponsors</a>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Check availability and rates on Booking.com</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Check availability and rates on Booking.com</a>
                     <div class="language-switcher">
                         <a href="/index.html" class="lang-link">JP</a>
                         <span>/</span>
@@ -118,7 +120,7 @@
         <a href="flower-shop.html" class="mobile-nav-link">Flowers</a>
         <a href="blog.en.html" class="mobile-nav-link">Blog</a>
         <a href="sponsor.en.html" class="mobile-nav-link">Sponsors</a>
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Check availability and rates on Booking.com</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Check availability and rates on Booking.com</a>
     </div>
 
     <main>
@@ -143,13 +145,13 @@
             <div class="booking-widget" id="bookingWidget">
                 <div class="widget-header">
                     <h3 class="widget-title">About Reservations</h3>
-                    <p class="widget-subtitle" style="color: #d4af37; font-weight: 600; font-size: 1.1rem;">Reservations are available through Booking.com</p>
+                    <p class="widget-subtitle widget-subtitle--accent">Reservations are available through Booking.com</p>
                 </div>
-                <div style="padding: 2rem; background: #f9f9f9; border-radius: 8px; text-align: center;">
+                <div class="booking-widget-box">
                     <p style="margin: 0 0 1.25rem; line-height: 1.8;">
                         Please check current availability and rates, then complete your reservation on Booking.com.
                     </p>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary">
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                         Check availability and rates on Booking.com
                     </a>
                 </div>
@@ -168,11 +170,11 @@
                     <h3>TikTok Videos Now Live!</h3>
                     <p>We're sharing the inn-making process on TikTok. Check out the slider below to watch!<br>The latest information is posted on our social media.</p>
                     <div class="social-links-video">
-                        <a href="https://www.instagram.com/suz.u3n.chu" target="_blank" class="social-link-video instagram">
+                        <a href="https://www.instagram.com/suz.u3n.chu" target="_blank" rel="noopener noreferrer" class="social-link-video instagram">
                             <svg><use xlink:href="#icon-instagram"/></svg>
                             <span>Instagram</span>
                         </a>
-                        <a href="https://www.tiktok.com/@suz.u3n.chu0?_t=ZS-8yBQLiPWvea&_r=1" target="_blank" class="social-link-video tiktok">
+                        <a href="https://www.tiktok.com/@suz.u3n.chu0?_t=ZS-8yBQLiPWvea&_r=1" target="_blank" rel="noopener noreferrer" class="social-link-video tiktok">
                             <svg><use xlink:href="#icon-tiktok"/></svg>
                             <span>TikTok (Going Viral!)</span>
                         </a>
@@ -382,7 +384,7 @@
                                      <li><span>Minimum rate guideline</span> <span class="price">From ¥10,000 for 1 guest</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">Check availability and rates</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">Check availability and rates</a>
                         </div>
                     </div>
                     <!-- Room B -->
@@ -405,7 +407,7 @@
                                      <li><span>Minimum rate guideline</span> <span class="price">From ¥7,000 for 1 guest</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">Check availability and rates</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">Check availability and rates</a>
                         </div>
                     </div>
                     <!-- Room C -->
@@ -428,7 +430,7 @@
                                     <li><span>Minimum rate guideline</span> <span class="price">From ¥7,000 for 1 guest</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">Check availability and rates</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">Check availability and rates</a>
                         </div>
                     </div>
                     <!-- Room D -->
@@ -451,7 +453,7 @@
                                     <li><span>Minimum rate guideline</span> <span class="price">From ¥6,000 for 1 guest</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">Check availability and rates</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">Check availability and rates</a>
                         </div>
                     </div>
                 </div>
@@ -545,7 +547,7 @@
                             <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="benefit-icon"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Luggage storage after check-out</li>
                             <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="benefit-icon"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>Free anytime during your stay</li>
                         </ul>
-                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; justify-content: center;">Check availability and rates on Booking.com</a>
+                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; justify-content: center;">Check availability and rates on Booking.com</a>
                     </div>
                 </div>
                 <div class="service-notes" data-aos="fade-up">
@@ -863,7 +865,7 @@
                         We look forward to seeing you.
                     </p>
                     <div class="cta-buttons">
-                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary">
+                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                             Check availability and rates on Booking.com
                         </a>
                     </div>
@@ -907,10 +909,10 @@
                         Email: <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
                     </p>
                     <p style="margin-top: 0.75rem;">
-                        Hotel Operator (Entrusted): <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener">Archi-Prisma Design Works</a>
+                        Hotel Operator (Entrusted): <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" class="keep-together">Archi-Prisma Design Works</a>
                     </p>
                     <div class="social-links">
-                        <a href="https://www.instagram.com/suz.u3n.chu/?utm_source=ig_embed&ig_rid=4756f330-ea74-4e2d-8b51-a5b7528b63b9" target="_blank" class="social-link" aria-label="Instagram"><svg><use xlink:href="#icon-instagram"/></svg></a>
+                        <a href="https://www.instagram.com/suz.u3n.chu/?utm_source=ig_embed&ig_rid=4756f330-ea74-4e2d-8b51-a5b7528b63b9" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><svg><use xlink:href="#icon-instagram"/></svg></a>
                     </div>
                 </div>
                 <div class="footer-section">
@@ -944,7 +946,7 @@
         </div>
     </div>
 
-    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-2"></script>
 
     <script>
         function loadTikTok(placeholder) {
@@ -1189,11 +1191,26 @@
         const modalFooter = document.getElementById('modalFooter');
 
         // --- Modal display/hide ---
-        const showModal = (title, message, footerContent = '<button class="btn modal-close-btn" onclick="closeModal()">Close</button>') => {
+        const showModal = (title, messageNodes, footerNodes = null) => {
             if (!modal || !modalTitle || !modalMessage || !modalFooter) return;
             modalTitle.textContent = title;
-            modalMessage.innerHTML = message;
-            modalFooter.innerHTML = footerContent;
+            if (Array.isArray(messageNodes)) {
+                modalMessage.replaceChildren(...messageNodes);
+            } else if (messageNodes instanceof Node) {
+                modalMessage.replaceChildren(messageNodes);
+            } else {
+                modalMessage.textContent = String(messageNodes || '');
+            }
+            if (Array.isArray(footerNodes) && footerNodes.length > 0) {
+                modalFooter.replaceChildren(...footerNodes);
+            } else {
+                const closeBtn = document.createElement('button');
+                closeBtn.type = 'button';
+                closeBtn.className = 'btn modal-close-btn';
+                closeBtn.textContent = 'Close';
+                closeBtn.addEventListener('click', closeModal);
+                modalFooter.replaceChildren(closeBtn);
+            }
             modal.classList.add('active');
         };
         const closeModal = () => {
@@ -1204,247 +1221,33 @@
             modal.addEventListener('click', (e) => {
                 if (e.target === modal) closeModal();
             });
-        }
-
-        // --- Pricing logic ---
-        const ROOM_DETAILS = {
-            'triple': { name: 'Room A', capacity: 3 },
-            'twin': { name: 'Room B', capacity: 2 },
-            'semi-twin': { name: 'Room C', capacity: 2 },
-            'single': { name: 'Room D', capacity: 1 }
-        };
-
-        function calculatePrice(roomType, guests, checkinDateStr) { // Added checkinDateStr
-            const numGuests = parseInt(guests, 10);
-            let basePrice = 0;
-
-            if (roomType === 'single') {
-                basePrice = 5000;
-            } else if (roomType === 'semi-twin') {
-                if (numGuests === 1) basePrice = 7000;
-                else if (numGuests === 2) basePrice = 10000;
-            } else if (roomType === 'twin') {
-                if (numGuests === 1) basePrice = 7000;
-                else if (numGuests === 2) basePrice = 10000;
-            } else if (roomType === 'triple') {
-                if (numGuests === 1) basePrice = 10000;
-                else if (numGuests === 2) basePrice = 10000;
-                else if (numGuests >= 3) basePrice = 15000;
-            } else {
-                return 0; // For unknown room types
+            const initialClose = modal.querySelector('.modal-close-btn');
+            if (initialClose) {
+                initialClose.addEventListener('click', closeModal);
             }
-
-            // Get check-in date information
-            const checkinDate = new Date(checkinDateStr);
-            const year = checkinDate.getFullYear();
-            const month = checkinDate.getMonth(); // 0-based (0=January, 11=December)
-            const day = checkinDate.getDate();
-
-            // New Year season pricing (12/24-12/31 or 1/1-1/5)
-            const isNewYearSeason = (month === 11 && day >= 24) || (month === 0 && day <= 5);
-
-            if (isNewYearSeason) {
-                console.log('🎍 New Year season pricing applied: Base price ×2.0');
-                basePrice *= 2.0; // 100% UP
-            } else {
-                // Obon period pricing (8/12-16 check-in)
-                const obonStart = new Date(year, 7, 12); // August is 7 (0-based)
-                const obonEnd = new Date(year, 7, 16);
-
-                if (checkinDate >= obonStart && checkinDate <= obonEnd) {
-                    console.log('🎋 Obon period pricing applied: Base price ×1.5');
-                    basePrice *= 1.5; // 50% UP
-                } else {
-                    // Weekend/holiday pricing calculation (outside of special periods)
-                    const dayOfWeek = checkinDate.getDay(); // 0 = Sunday, 6 = Saturday
-
-                    // 1.2x multiplier for check-in on Friday (5), Saturday (6), or the day before a holiday (isPreHoliday)
-                    if (dayOfWeek === 5 || dayOfWeek === 6 || isPreHoliday(checkinDate)) {
-                        basePrice *= 1.20; // 20% UP
-                    }
-                }
-            }
-
-            return Math.round(basePrice); // Rounding
-        }
-
-        // --- Booking logic ---
-
-        /* ① GAS Endpoint */
-        const ENDPOINT = "https://script.google.com/macros/s/AKfycbx38gteyFQ9LnYtAIP5iFI1x16QyknqiWn0Gm44ittEULRPRKURO-TAEjcwrmBWD8W2/exec";
-
-        // Holiday list for 2025 (YYYY-MM-DD format)
-        const HOLIDAYS_2025 = new Set([
-            '2025-01-01', '2025-01-13', '2025-02-11', '2025-02-23', '2025-02-24',
-            '2025-03-20', '2025-04-29', '2025-04-30', '2025-05-01', '2025-05-02',
-            '2025-05-03', '2025-05-04', '2025-05-05', '2025-05-06', '2025-07-21',
-            '2025-08-11', '2025-08-13', '2025-08-14', '2025-08-15', '2025-08-16',
-            '2025-09-15', '2025-09-23', '2025-10-13', '2025-11-03', '2025-11-23',
-            '2025-11-24', '2025-12-29', '2025-12-30', '2025-12-31'
-        ]);
-
-        // Helper function to format date to YYYY-MM-DD
-        function formatDateToYYYYMMDD(date) {
-            const year = date.getFullYear();
-            const month = String(date.getMonth() + 1).padStart(2, '0');
-            const day = String(date.getDate()).padStart(2, '0');
-            return `${year}-${month}-${day}`;
-        }
-
-        // Helper function to check if a date is a holiday
-        function isHoliday(date) {
-            return HOLIDAYS_2025.has(formatDateToYYYYMMDD(date));
-        }
-
-        // Helper function to check if the day after is a holiday (i.e., current day is pre-holiday)
-        function isPreHoliday(date) {
-            const nextDay = new Date(date);
-            nextDay.setDate(date.getDate() + 1);
-            return isHoliday(nextDay);
-        }
-
-        /* ② Availability search logic */
-        async function searchAvailability(event) {
-            event.preventDefault();
-            const btn = event.target.querySelector('.search-btn');
-            if (btn.disabled) return;
-            btn.disabled = true;
-            btn.innerHTML = 'Searching…';
-
-            const cin = document.getElementById('checkinDate').value;
-            const cout = document.getElementById('checkoutDate').value;
-            const guests = document.getElementById('guestCount').value;
-            const type = document.getElementById('roomType').value; // Room type selected by the user
-
-            try {
-                // Use URLSearchParams (to avoid CORS errors)
-                const formData = new URLSearchParams();
-                const allMinors = document.querySelector('input[name="allMinors"]:checked').value;
-                formData.append('data', JSON.stringify({
-                    action: 'search',
-                    cin: cin,
-                    cout: cout,
-                    guests: guests,
-                    type: type,
-                    allMinors: allMinors
-                }));
-
-                const response = await fetch(ENDPOINT, {
-                    method: 'POST',
-                    body: formData  // Content
-                });
-                
-                if (!response.ok) {
-                    let errorMsg = `Failed to communicate with the server (HTTP ${response.status}).`;
-                    try {
-                        const errorData = await response.json();
-                        errorMsg = errorData.msg || errorMsg;
-                    } catch (e) { /* Use the original error message if JSON parsing fails */ }
-                    throw new Error(errorMsg);
-                }
-                
-                const data = await response.json();
-
-                if (!data.ok) {
-                    throw new Error(data.msg || 'An error occurred on the server.');
-                }
-
-                if (data.rooms.length === 0) {
-                    showModal('Fully Booked 😢', 'Unfortunately, there are no rooms available for the specified conditions.<br>Please try again with different dates or number of guests.');
-                    return;
-                }
-
-                // Get details for the room type selected by the user
-                const selectedRoomDetails = ROOM_DETAILS[type];
-                if (!selectedRoomDetails) {
-                    throw new Error('The selected room type was not found.');
-                }
-
-                const perNightPrice = calculatePrice(type, guests, cin); // Use type here as well
-
-                const checkinDate = new Date(cin);
-                const checkoutDate = new Date(cout);
-                const nights = Math.round((checkoutDate - checkinDate) / (1000 * 60 * 60 * 24)); // Calculate number of nights
-                const totalPrice = perNightPrice * nights; // Calculate total price
-
-                const html = `
-                    <b>Room found!</b><br>
-                    Room: ${selectedRoomDetails.name}<br>
-                    Capacity: Up to ${selectedRoomDetails.capacity} people<br>
-                    ${type === 'twin' ? 'Two people will share one semi-double bed.<br>' : ''}
-                    Accommodation fee: <b>¥${totalPrice.toLocaleString()}</b> (${guests} people / ${nights} nights)<br><br>
-                    <p>Do you want to proceed with booking this room?</p>
-                `;
-                const footer = `<button class="btn btn-primary" onclick="bookNow('${data.rooms[0].id}', ${totalPrice})">Book this room</button> <button class="btn modal-close-btn" onclick="closeModal()">Cancel</button>`;
-                showModal('Search Results', html, footer);
-
-            } catch (err) {
-                showModal('Search Error', `An error occurred during the search.<br><small>Details: ${err.message}</small><br><br>Please try again later.`);
-                console.error('Search error:', err);
-            } finally {
-                btn.disabled = false;
-                btn.innerHTML = '<svg><use xlink:href="#icon-search"/></svg> Search';
-            }
-        }
-
-        /* ③ Booking confirmation logic */
-        async function bookNow(roomId, price) {
-            closeModal(); 
-            // Redirect to confirmation page with booking information as URL parameters
-            const checkinDate = document.getElementById('checkinDate').value;
-            const checkoutDate = document.getElementById('checkoutDate').value;
-            const guests = document.getElementById('guestCount').value;
-            const roomType = document.getElementById('roomType').value;
-
-            const params = new URLSearchParams({
-                roomId: roomId,
-                price: price,
-                checkin: checkinDate,
-                checkout: checkoutDate,
-                guests: guests,
-                roomType: roomType,
-                allMinors: document.querySelector('input[name="allMinors"]:checked').value
-            }).toString();
-
-            window.location.href = `reservation-confirmation.html?${params}`;
-        }
-
-        // --- Other UI manipulation functions ---
-        function openLightGallery(galleryId) {
-            // This function is not currently in use, but is left for the future
         }
 
         function openChat() {
-            const chatBotUrl = "./chatbot.html?v=20260430-phone";
+            const iframe = document.createElement('iframe');
+            iframe.src = './chatbot.html?v=20260430-phone';
+            iframe.title = 'White Hotel Kamakura Chatbot';
+            iframe.width = '100%';
+            iframe.frameBorder = '0';
+            iframe.style.cssText = 'border: none; border-radius: 8px; height: calc(100vh - 180px);';
 
-            const iframeHtml = `
-                <iframe 
-                    src="${chatBotUrl}" 
-                    width="100%" 
-                    height="calc(100vh - 180px)" // Height may need adjustment
-                    frameborder="0" 
-                    style="border: none; border-radius: 8px;">
-                </iframe>
-                <p style="font-size: 0.8rem; color: #666; margin-top: 10px; text-align: center;">
-                    If the chat above does not resolve your issue, please contact us directly by phone or email.<br>
-                    <a href="tel:09032530423">090-3253-0423</a> or <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
-                </p>
-            `;
-            showModal('Contact Us by Chat', iframeHtml, '<button class="btn modal-close-btn" onclick="closeModal()">Close</button>');
+            const note = document.createElement('p');
+            note.style.cssText = 'font-size: 0.8rem; color: #666; margin-top: 10px; text-align: center;';
+            note.append('If the chat above does not resolve your issue, please contact us directly by phone or email.', document.createElement('br'));
+            const telLink = document.createElement('a');
+            telLink.href = 'tel:09032530423';
+            telLink.textContent = '090-3253-0423';
+            const mailLink = document.createElement('a');
+            mailLink.href = 'mailto:white-hotel@archi-prisma.co.jp';
+            mailLink.textContent = 'white-hotel@archi-prisma.co.jp';
+            note.append(telLink, ' or ', mailLink);
+
+            showModal('Contact Us by Chat', [iframe, note]);
         }
-
-        function selectRoomType(index) {
-            const roomTypeEl = document.getElementById('roomType');
-            const roomValues = ['triple', 'twin', 'semi-twin', 'single']; // Array of room value values
-            if (index >= 0 && index < roomValues.length) {
-                roomTypeEl.value = roomValues[index];
-                // Update guest count options as well
-                const event = new Event('change');
-                roomTypeEl.dispatchEvent(event);
-            }
-        }
-
-        
 
         // --- Application initialization ---
         function initializeApp() {
@@ -1513,98 +1316,6 @@
                     }
                 });
             });
-
-            // Link Room Type and Guest Count
-            const guestCountEl = document.getElementById('guestCount');
-            const roomTypeEl = document.getElementById('roomType');
-
-            const updateGuestOptions = () => {
-                const selectedRoomType = roomTypeEl.value;
-                const currentGuests = parseInt(guestCountEl.value);
-                let maxGuests = 4; // Default max guests
-
-                // Set max guests based on room type
-                if (selectedRoomType === 'single') maxGuests = 1;
-                else if (selectedRoomType === 'semi-twin') maxGuests = 2;
-                else if (selectedRoomType === 'twin') maxGuests = 2;
-                else if (selectedRoomType === 'triple') maxGuests = 3;
-
-                // Update options
-                guestCountEl.innerHTML = '';
-                for (let i = 1; i <= maxGuests; i++) {
-                    const option = document.createElement('option');
-                    option.value = i;
-                    option.textContent = `${i} person(s)`;
-                    guestCountEl.appendChild(option);
-                }
-
-                // If the current number of guests exceeds the new max, set it to the max
-                if (currentGuests > maxGuests) {
-                    guestCountEl.value = maxGuests;
-                } else {
-                    guestCountEl.value = currentGuests; // Maintain previous selection
-                }
-            };
-
-            // Update guest options on initial load and when room type changes
-            if (guestCountEl && roomTypeEl) {
-                roomTypeEl.addEventListener('change', updateGuestOptions);
-                updateGuestOptions(); // Initial display
-            }
-            
-            // Date Picker
-            const today = new Date();
-            const tomorrow = new Date(today);
-            tomorrow.setDate(tomorrow.getDate() + 1);
-            const formatDate = (date) => date.toISOString().split('T')[0];
-            const checkinDateEl = document.getElementById('checkinDate');
-            const checkoutDateEl = document.getElementById('checkoutDate');
-
-            // Set dates on initial load
-            if (checkinDateEl && checkoutDateEl) {
-                checkinDateEl.min = formatDate(today);
-                checkinDateEl.value = formatDate(today);
-                checkinDateEl.max = '2027-10-14';
-            }
-            if (checkoutDateEl) {
-                checkoutDateEl.min = formatDate(tomorrow);
-                checkoutDateEl.value = formatDate(tomorrow);
-                checkoutDateEl.max = '2027-10-15';
-            }
-
-            // Auto-adjust check-out date when check-in date changes
-            if (checkinDateEl) {
-                checkinDateEl.addEventListener('change', function() {
-                    const checkinDate = new Date(this.value);
-                    const nextDay = new Date(checkinDate);
-                    nextDay.setDate(nextDay.getDate() + 1);
-                    const nextDayStr = formatDate(nextDay);
-                    checkoutDateEl.min = nextDayStr;
-                    if (checkoutDateEl.value <= this.value) {
-                        checkoutDateEl.value = nextDayStr;
-                    }
-                });
-            }
-
-            // Show/hide minor consent section
-            const allMinorsRadios = document.querySelectorAll('input[name="allMinors"]');
-            const minorConsentSection = document.getElementById('minorConsentSection');
-            const allMinorsYes = document.getElementById('allMinorsYes');
-
-            const toggleMinorConsentSection = () => {
-                if (allMinorsYes.checked) {
-                    minorConsentSection.style.display = 'block';
-                } else {
-                    minorConsentSection.style.display = 'none';
-                }
-            };
-
-            if (allMinorsYes && minorConsentSection) {
-                allMinorsRadios.forEach(radio => {
-                    radio.addEventListener('change', toggleMinorConsentSection);
-                });
-                toggleMinorConsentSection(); // Initial display
-            }
 
             // FAQ
             const faqContainer = document.getElementById('faqContainer');

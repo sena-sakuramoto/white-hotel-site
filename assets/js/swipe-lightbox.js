@@ -345,7 +345,10 @@
         };
 
         rootEl.addEventListener('touchend', onTouchFinish, { passive: true });
-        rootEl.addEventListener('touchcancel', onTouchFinish, { passive: true });
+        rootEl.addEventListener('touchcancel', () => {
+            gesture = null;
+            if (isOpen && !isClosing) resetStageStyles(true);
+        }, { passive: true });
     }
 
     function open(nextItems, startIndex = 0) {

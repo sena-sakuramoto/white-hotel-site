@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>特定商取引法に基づく表記 | White Hotel Kamakura</title>
     <meta name="description" content="White Hotel Kamakuraの特定商取引法に基づく表記です。">
@@ -11,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
     <style>
         body {
             background-color: var(--bg-offwhite);
@@ -91,7 +93,7 @@
                     <a href="story.html" class="nav-link">物語</a>
                     <a href="flower-shop.html" class="nav-link">花屋</a>
                     <a href="blog.html" class="nav-link">ブログ</a>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Booking.comで空室・料金を確認する</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Booking.comで空室・料金を確認する</a>
                 </nav>
                 <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="メニューを開閉する">
                     <span></span>
@@ -111,22 +113,22 @@
         <a href="story.html" class="mobile-nav-link">物語</a>
         <a href="flower-shop.html" class="mobile-nav-link">花屋</a>
         <a href="blog.html" class="mobile-nav-link">ブログ</a>
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
     </div>
 
     <main>
         <div class="content-container">
-            <h1>特定商取引法に基づく表記</h1>
+            <h1>特定商取引法に<span class="keep-together">基づく表記</span></h1>
 
-            <table class="pricing-table" style="margin-top: 1.5rem;">
+            <table class="legal-info-table">
                 <tbody>
                     <tr>
                         <th>施設名（屋号）</th>
-                        <td>White Hotel Kamakura（ホワイトホテル鎌倉）</td>
+                        <td>White Hotel Kamakura<span class="keep-together">（ホワイトホテル鎌倉）</span></td>
                     </tr>
                     <tr>
                         <th>運営受託者</th>
-                        <td><a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener" style="color: var(--primary-color); text-decoration: underline;">Archi-Prisma Design works株式会社</a></td>
+                        <td><a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" class="keep-together" style="color: var(--primary-color); text-decoration: underline;">Archi-Prisma Design works株式会社</a></td>
                     </tr>
                     <tr>
                         <th>運営責任者</th>
@@ -134,11 +136,11 @@
                     </tr>
                     <tr>
                         <th>所在地（ホテル）</th>
-                        <td>〒248-0012　神奈川県鎌倉市御成町 2-20 <a href="https://www.navitime.co.jp/maps/poi?code=02011-00000000000000000001" target="_blank" style="color: var(--primary-color); text-decoration: underline;">NAVITIME</a></td>
+                        <td>〒248-0012　神奈川県鎌倉市御成町 2-20 <a href="https://www.navitime.co.jp/maps/poi?code=02011-00000000000000000001" target="_blank" rel="noopener noreferrer" class="keep-together" style="color: var(--primary-color); text-decoration: underline;">NAVITIME</a></td>
                     </tr>
                     <tr>
                         <th>電話番号</th>
-                        <td>090-3253-0423（受付 10:00 – 18:00） <a href="tel:09032530423" style="color: var(--primary-color); text-decoration: underline;">お電話</a></td>
+                        <td><a href="tel:09032530423" style="color: var(--primary-color); text-decoration: underline;">090-3253-0423</a> <span class="keep-together">（受付 10:00 – 18:00）</span></td>
                     </tr>
                     <tr>
                         <th>メールアドレス</th>
@@ -146,11 +148,11 @@
                     </tr>
                     <tr>
                         <th>サイトURL</th>
-                        <td><a href="https://white-hotel.archi-prisma.co.jp/" target="_blank" style="color: var(--primary-color); text-decoration: underline;">https://white-hotel.archi-prisma.co.jp/</a></td>
+                        <td><a href="https://white-hotel.archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); text-decoration: underline;">https://white-hotel.archi-prisma.co.jp/</a></td>
                     </tr>
                     <tr>
                         <th>販売価格</th>
-                        <td>各プラン詳細ページに税込表示（例：Room A 5,000 円/泊 など）</td>
+                        <td>各プラン詳細ページに税込表示<span class="keep-together">（例：Room A 5,000 円/泊 など）</span></td>
                     </tr>
                     <tr>
                         <th>商品代金以外の必要料金</th>
@@ -158,11 +160,11 @@
                     </tr>
                     <tr>
                         <th>お支払い方法</th>
-                        <td>現金のみ（クレジットカード・電子マネーは準備中）</td>
+                        <td>現金のみ<span class="keep-together">（クレジットカード・電子マネーは準備中）</span></td>
                     </tr>
                     <tr>
                         <th>お支払い時期</th>
-                        <td>チェックイン時（現地精算）</td>
+                        <td>チェックイン時<span class="keep-together">（現地精算）</span></td>
                     </tr>
                     <tr>
                         <th>サービス提供時期</th>
@@ -170,7 +172,7 @@
                     </tr>
                     <tr>
                         <th>キャンセル</th>
-                        <td>ご宿泊3日前 23:59 まで無料／以降は宿泊料金100％（詳細は<a href="cancellation-policy.html" style="color: var(--primary-color); text-decoration: underline;">キャンセルポリシー</a>参照）</td>
+                        <td>ご宿泊3日前 23:59 まで無料／以降は宿泊料金100％<span class="keep-together">（詳細は<a href="cancellation-policy.html" style="color: var(--primary-color); text-decoration: underline;">キャンセルポリシー</a>参照）</span></td>
                     </tr>
                     <tr>
                         <th>返品・交換</th>
@@ -178,11 +180,11 @@
                     </tr>
                     <tr>
                         <th>予約成立</th>
-                        <td>当館が予約確認メールを送信した時点で成立</td>
+                        <td>当館または予約サイトの予約確認通知をもって成立</td>
                     </tr>
                     <tr>
                         <th>旅館業営業許可</th>
-                        <td>鎌倉保健福祉事務所 許可施設（許可番号確認中）</td>
+                        <td>鎌倉保健福祉事務所 許可施設 <span class="keep-together">（許可番号確認中）</span></td>
                     </tr>
                 </tbody>
             </table>

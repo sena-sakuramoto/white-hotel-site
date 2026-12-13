@@ -11,6 +11,8 @@
       gtag('config', 'G-6HLY44XNBP');
     </script>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ホワイトホテル鎌倉 | 鎌倉駅徒歩2分、花のある小さな宿</title>
     <meta name="description" content="鎌倉駅徒歩2分。歴史ある宿の記憶を大切に、若手建築家チームと花の専門家が空間づくりと運営に携わる小さなホテルです。">
@@ -34,7 +36,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
 
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
 
     <style>
         /* FOUC防止のためのクリティカルCSS */
@@ -117,7 +119,7 @@
             <h3 class="modal-header" id="modalTitle"></h3>
             <div class="modal-body" id="modalMessage"></div>
             <div class="modal-footer" id="modalFooter">
-                <button class="btn modal-close-btn" onclick="closeModal()">閉じる</button>
+                <button type="button" class="btn modal-close-btn">閉じる</button>
             </div>
         </div>
     </div>
@@ -139,7 +141,7 @@
                     <a href="story.html" class="nav-link">物語</a>
                     <a href="flower-shop.html" class="nav-link">花屋</a>
                     <a href="blog.html" class="nav-link">ブログ</a>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Booking.comで空室・料金を確認する</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Booking.comで空室・料金を確認する</a>
                     <div class="language-switcher">
                         <a href="/index.html" class="lang-link active">JP</a>
                         <span>/</span>
@@ -165,7 +167,7 @@
         <a href="story.html" class="mobile-nav-link">物語</a>
         <a href="flower-shop.html" class="mobile-nav-link">花屋</a>
         <a href="blog.html" class="mobile-nav-link">ブログ</a>
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
     </div>
 
     <main>
@@ -179,11 +181,11 @@
             <div class="hero-bg"></div>
             <div class="container">
                 <div class="hero-content">
-                    <div class="hero-badge">鎌倉駅徒歩2分 • 江ノ電ビュー • 花のある宿</div>
+                    <div class="hero-badge"><span class="keep-together">鎌倉駅徒歩2分</span> • <span class="keep-together">江ノ電ビュー</span> • <span class="keep-together">花のある宿</span></div>
                     <h1>あなたの旅が、<br>物語をつむぐ宿。</h1>
                     <p class="hero-subtitle">
-                        ここは、若手建築家チームが<br class="sp-break">未来へと繋ぐ、<br>再生プロジェクトの舞台。<br>
-                        あなたの滞在が、<br class="sp-break">この宿の新しい１ページになります。
+                        ここは、若手建築家チームが<br class="sp-break"><span class="keep-together">未来へと繋ぐ、</span><span class="keep-together">再生プロジェクトの舞台。</span><br>
+                        あなたの滞在が、<br class="sp-break">この宿の新しい<span class="keep-together">１ページになります。</span>
                     </p>
                 </div>
             </div>
@@ -191,14 +193,14 @@
             <div class="booking-widget" id="bookingWidget">
                 <div class="widget-header">
                     <h3 class="widget-title">ご予約について</h3>
-                    <p class="widget-subtitle" style="color: #d4af37; font-weight: 600; font-size: 1.1rem;">ご予約はBooking.comで承ります</p>
+                    <p class="widget-subtitle widget-subtitle--accent">ご予約は<span class="keep-together">Booking.comで承ります</span></p>
                 </div>
-                <div style="padding: 2rem; background: #f9f9f9; border-radius: 8px; text-align: center;">
+                <div class="booking-widget-box">
                     <p style="margin: 0 0 1.25rem; line-height: 1.8;">
-                        空室状況と最新の宿泊料金をご確認のうえ、Booking.comからお申し込みください。
+                        空室状況と最新の宿泊料金を<span class="keep-together">ご確認のうえ、</span><br class="sp-break">Booking.comから<span class="keep-together">お申し込みください。</span>
                     </p>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary">
-                        Booking.comで空室・料金を確認する
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Booking.comで<span class="keep-together">空室・料金を確認する</span>
                     </a>
                 </div>
             </div>
@@ -209,7 +211,7 @@
                 <div class="section-header">
                     <h2 class="section-title">私たちの宿づくり</h2>
                     <p class="section-subtitle">
-                        <span class="no-break">若手建築家チームが奮闘する、<br class="sp-break">宿づくりの裏側を<br class="sp-break">ショート動画でお届けします。</span>
+                        若手建築家チームが奮闘する、<br class="sp-break"><span class="keep-together">宿づくりの裏側を</span><br class="sp-break"><span class="keep-together">ショート動画でお届けします。</span>
                     </p>
                 </div>
                 <div class="coming-soon-container">
@@ -218,13 +220,17 @@
                         <span class="viral-subtext">話題沸騰中！</span>
                     </div>
                     <h3>TikTok動画公開中！</h3>
-                    <p>宿づくりの様子を<br class="sp-break">TikTokで公開しています。<br>下のスライダーで<br class="sp-break">ご覧いただけます！<br>最新情報は、<br class="sp-break">SNSで発信しています。</p>
+                    <p>
+                        <span style="display: block;">宿づくりの様子を<span class="keep-together">TikTokで公開しています。</span></span>
+                        <span style="display: block;">下のスライダーで<span class="keep-together">ご覧いただけます！</span></span>
+                        <span style="display: block;">最新情報は<span class="keep-together">SNSで発信しています。</span></span>
+                    </p>
                     <div class="social-links-video">
-                        <a href="https://www.instagram.com/suz.u3n.chu" target="_blank" class="social-link-video instagram">
+                        <a href="https://www.instagram.com/suz.u3n.chu" target="_blank" rel="noopener noreferrer" class="social-link-video instagram">
                             <svg><use xlink:href="#icon-instagram"/></svg>
                             <span>Instagram</span>
                         </a>
-                        <a href="https://www.tiktok.com/@suz.u3n.chu0?_t=ZS-8yBQLiPWvea&_r=1" target="_blank" class="social-link-video tiktok">
+                        <a href="https://www.tiktok.com/@suz.u3n.chu0?_t=ZS-8yBQLiPWvea&_r=1" target="_blank" rel="noopener noreferrer" class="social-link-video tiktok">
                             <svg><use xlink:href="#icon-tiktok"/></svg>
                             <span>TikTok (大バズり中)</span>
                         </a>
@@ -391,7 +397,7 @@
         <section id="rooms" class="rooms-section">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">お部屋と料金のご案内</h2>
+                    <h2 class="section-title">お部屋と料金の<span class="keep-together">ご案内</span></h2>
                     <p class="section-subtitle rooms-intro">
                         <span>シンプルで心地いい、個性ある4つのお部屋をご用意しました。</span>
                         <span>全室から江ノ電を望め、ご利用人数に応じたお部屋をお選びいただけます。</span>
@@ -420,7 +426,7 @@
                                      <li><span>最低料金の目安</span> <span class="price">1名様 ¥10,000〜</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
                         </div>
                     </div>
                     <!-- Room B -->
@@ -443,7 +449,7 @@
                                      <li><span>最低料金の目安</span> <span class="price">1名様 ¥7,000〜</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
                         </div>
                     </div>
                     <!-- Room C -->
@@ -466,7 +472,7 @@
                                     <li><span>最低料金の目安</span> <span class="price">1名様 ¥7,000〜</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
                         </div>
                     </div>
                     <!-- Room D -->
@@ -489,7 +495,7 @@
                                     <li><span>最低料金の目安</span> <span class="price">1名様 ¥6,000〜</span></li>
                                 </ul>
                             </div>
-                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
+                            <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary room-booking-btn">空室・料金を確認する</a>
                         </div>
                     </div>
                 </div>
@@ -532,7 +538,7 @@
                         <img src="images/opt/flower-display.webp" alt="ドライフラワーの商品ディスプレイ" width="720" height="960" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
                     </div>
                     <div class="service-card-content">
-                        <h3 class="service-card-title">アートフラワーショップ花木秀</h3>
+                        <h3 class="service-card-title">アートフラワーショップ<span class="keep-together">花木秀</span></h3>
                         <p class="service-card-description home-flower-description"><span>ご宿泊のお客様はもちろん、地域の方や鎌倉を訪れた方にも</span><span>ご利用いただけるフラワーショップです。</span><span>客室や館内にも、季節に寄り添う花を取り入れています。</span></p>
                         <p class="home-flower-action"><a href="flower-shop.html" class="btn btn-primary">花屋について詳しく見る</a></p>
                     </div>
@@ -543,7 +549,7 @@
         <section id="services" class="services-section">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">手ぶらで楽しむ、鎌倉の旅</h2>
+                    <h2 class="section-title">手ぶらで楽しむ、<span class="keep-together">鎌倉の旅</span></h2>
                     <p class="section-subtitle service-intro">
                         <span>ご宿泊のお客様も、そうでないお客様も。</span>
                         <span>どなたでも利用できる手荷物預かりで、鎌倉散策を身軽に楽しめます。</span>
@@ -592,7 +598,7 @@
                             <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="benefit-icon"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>チェックアウト後のお預かり</li>
                             <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="benefit-icon"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>ご宿泊期間中はいつでも無料</li>
                         </ul>
-                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; justify-content: center;">Booking.comで空室・料金を確認する</a>
+                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; justify-content: center;">Booking.comで<span class="keep-together">空室・料金を確認する</span></a>
                     </div>
                 </div>
                 <div class="service-notes" data-aos="fade-up">
@@ -611,8 +617,8 @@
             <div class="container">
                 <div class="map-container">
                     <div class="map-info" data-aos="fade-right">
-                        <h2 class="section-title map-title">鎌倉散策の、秘密基地に。</h2>
-                        <p class="section-subtitle" style="color: var(--text-primary); margin: 0 auto 2rem;">行きたい場所は、すぐそこ。ここを拠点に、気ままな鎌倉の旅へ出かけよう。</p>
+                        <h2 class="section-title map-title">鎌倉散策の、<span class="keep-together">秘密基地に。</span></h2>
+                        <p class="section-subtitle" style="color: var(--text-primary); margin: 0 auto 2rem;"><span style="display: block;">行きたい場所は、すぐそこ。</span><span style="display: block;">ここを拠点に、気ままな鎌倉の旅へ<span class="keep-together">出かけよう。</span></span></p>
                         <div class="location-grid" id="location-grid">
                             <div class="location-item active" data-location-query="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2716.9052598693493!2d139.54928662500606!3d35.31785059969351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601845c24760efcd%3A0x57b591a8af3a433!2z44Os44OH44Kj44O844K544Kk44OzIOODm-ODr-OCpOODiOODm-ODhuODqw!5e1!3m2!1sja!2sjp!4v1752052923352!5m2!1sja!2sjp">
                                 <div class="location-icon"><svg><use xlink:href="#icon-train"/></svg></div>
@@ -646,14 +652,14 @@
         <section id="rules" class="rules-section">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">当ホテルのご利用について</h2>
+                    <h2 class="section-title">当ホテルの<span class="keep-together">ご利用について</span></h2>
                     <p class="section-subtitle">
-                        ご滞在をより快適にお過ごしいただくためのご案内です。
+                        ご滞在をより快適にお過ごしいただくための<span class="keep-together">ご案内です。</span>
                     </p>
                 </div>
                 <div class="rules-content" data-aos="fade-up" data-aos-delay="100">
                     <div class="rule-item">
-                        <h4>チェックイン・チェックアウト</h4>
+                        <h4>チェックイン・<span class="keep-together">チェックアウト</span></h4>
                         <p>チェックイン: 15:00 ~ 21:00</p>
                         <p>チェックアウト: 10:00</p>
                     </div>
@@ -672,7 +678,7 @@
         <section id="reviews" class="reviews-section">
     <div class="container">
         <div class="section-header" data-aos="fade-up">
-            <h2 class="section-title">泊まってくれた、みんなの声</h2>
+            <h2 class="section-title">泊まってくれた、<span class="keep-together">みんなの声</span></h2>
             <p class="section-subtitle">
                 実際にご宿泊いただいたみなさんから、あたたかいお便りが届いています。
             </p>
@@ -778,8 +784,8 @@
                 <div class="section-header" data-aos="fade-up">
                     <h2 class="section-title">旅のアルバム</h2>
                     <p class="section-subtitle">
-                        私たちの宿の、何気ない日常の風景です。
-                        写真をクリックして、旅のイメージを膨らませてみてください。
+                        <span style="display: block;">私たちの宿の、<span class="keep-together">何気ない日常の風景です。</span></span>
+                        <span style="display: block;">写真をクリックして、<span class="keep-together">旅のイメージを</span><span class="keep-together">膨らませてみてください。</span></span>
                     </p>
                 </div>
 
@@ -908,8 +914,8 @@
                         空室状況と最新料金は、Booking.comでご確認ください。
                     </p>
                     <div class="cta-buttons">
-                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="btn btn-primary">
-                            Booking.comで空室・料金を確認する
+                        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            Booking.comで<span class="keep-together">空室・料金を確認する</span>
                         </a>
                     </div>
                 </div>
@@ -921,10 +927,10 @@
     <section class="sponsor-cta-section">
         <div class="container">
             <div class="sponsor-cta-content" data-aos="fade-up">
-                <h2 class="sponsor-cta-title">パートナーシップのご提案</h2>
+                <h2 class="sponsor-cta-title">パートナーシップの<span class="keep-together">ご提案</span></h2>
                 <p class="sponsor-cta-description">
-                    築50年の宿を再生する物語づくりに、ご協賛いただける企業様を募集しています。<br>
-                    鎌倉の新しい宿の未来を、一緒に紡いでいただけませんか？
+                    <span style="display: block;">築50年の宿を再生する物語づくりに、<span class="keep-together">ご協賛いただける企業様を募集しています。</span></span>
+                    <span style="display: block;">鎌倉の新しい宿の未来を、<span class="keep-together">一緒に紡いでいただけませんか？</span></span>
                 </p>
                 <div class="sponsor-cta-buttons">
                     <a href="sponsor.html" class="btn btn-primary sponsor-cta-btn">
@@ -952,10 +958,10 @@
                         Email: <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
                     </p>
                     <p style="margin-top: 0.75rem;">
-                        運営受託者: <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener">Archi-Prisma Design works株式会社</a>
+                        運営受託者: <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" class="keep-together">Archi-Prisma Design works株式会社</a>
                     </p>
                     <div class="social-links">
-                        <a href="https://www.instagram.com/suz.u3n.chu/?utm_source=ig_embed&ig_rid=4756f330-ea74-4e2d-8b51-a5b7528b63b9" target="_blank" class="social-link" aria-label="Instagram"><svg><use xlink:href="#icon-instagram"/></svg></a>
+                        <a href="https://www.instagram.com/suz.u3n.chu/?utm_source=ig_embed&ig_rid=4756f330-ea74-4e2d-8b51-a5b7528b63b9" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><svg><use xlink:href="#icon-instagram"/></svg></a>
                     </div>
                 </div>
                 <div class="footer-section">
@@ -992,7 +998,7 @@
         </div>
     </div>
 
-    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-2"></script>
 
     
     
@@ -1140,11 +1146,26 @@
         const modalFooter = document.getElementById('modalFooter');
 
         // --- モーダル表示・非表示 ---
-        const showModal = (title, message, footerContent = '<button class="btn modal-close-btn" onclick="closeModal()">閉じる</button>') => {
+        const showModal = (title, messageNodes, footerNodes = null) => {
             if (!modal || !modalTitle || !modalMessage || !modalFooter) return;
             modalTitle.textContent = title;
-            modalMessage.innerHTML = message;
-            modalFooter.innerHTML = footerContent;
+            if (Array.isArray(messageNodes)) {
+                modalMessage.replaceChildren(...messageNodes);
+            } else if (messageNodes instanceof Node) {
+                modalMessage.replaceChildren(messageNodes);
+            } else {
+                modalMessage.textContent = String(messageNodes || '');
+            }
+            if (Array.isArray(footerNodes) && footerNodes.length > 0) {
+                modalFooter.replaceChildren(...footerNodes);
+            } else {
+                const closeBtn = document.createElement('button');
+                closeBtn.type = 'button';
+                closeBtn.className = 'btn modal-close-btn';
+                closeBtn.textContent = '閉じる';
+                closeBtn.addEventListener('click', closeModal);
+                modalFooter.replaceChildren(closeBtn);
+            }
             modal.classList.add('active');
         };
         const closeModal = () => {
@@ -1155,268 +1176,34 @@
             modal.addEventListener('click', (e) => {
                 if (e.target === modal) closeModal();
             });
-        }
-
-        // --- 料金計算ロジック ---
-        const ROOM_DETAILS = {
-            'room-A': { name: 'Room A', capacity: 3, type: 'triple' },
-            'room-B': { name: 'Room B', capacity: 2, type: 'twin' },
-            'room-C': { name: 'Room C', capacity: 2, type: 'semi-twin' },
-            'room-D': { name: 'Room D', capacity: 1, type: 'single' }
-        };
-
-        function calculatePrice(roomId, guests, checkinDateStr) { // checkinDateStr を追加
-            const roomDetails = ROOM_DETAILS[roomId];
-            if (!roomDetails) return 0;
-
-            const roomType = roomDetails.type;
-            const numGuests = parseInt(guests, 10);
-            let basePrice = 0;
-
-            if (roomType === 'single') {
-                basePrice = 5000;
-            } else if (roomType === 'semi-twin') {
-                if (numGuests === 1) basePrice = 7000;
-                else if (numGuests === 2) basePrice = 10000;
-            } else if (roomType === 'twin') {
-                if (numGuests === 1) basePrice = 7000;
-                else if (numGuests === 2) basePrice = 10000;
-            } else if (roomType === 'triple') {
-                if (numGuests === 1) basePrice = 10000;
-                else if (numGuests === 2) basePrice = 10000;
-                else if (numGuests >= 3) basePrice = 15000;
-            } else {
-                return 0; // 不明な部屋タイプの場合
+            const initialClose = modal.querySelector('.modal-close-btn');
+            if (initialClose) {
+                initialClose.addEventListener('click', closeModal);
             }
-
-            // チェックイン日付の取得
-            const checkinDate = new Date(checkinDateStr);
-            const year = checkinDate.getFullYear();
-            const month = checkinDate.getMonth(); // 0-based (0=1月, 11=12月)
-            const day = checkinDate.getDate();
-
-            // 年末年始料金の判定 (12/24-12/31 または 1/1-1/5)
-            const isNewYearSeason = (month === 11 && day >= 24) || (month === 0 && day <= 5);
-
-            if (isNewYearSeason) {
-                console.log('🎍 年末年始料金適用: 基本料金 ×2.0');
-                basePrice *= 2.0; // 100% UP
-            } else {
-                // お盆料金の計算 (8/12-16 チェックイン)
-                const obonStart = new Date(year, 7, 12); // 8月は7 (0ベース)
-                const obonEnd = new Date(year, 7, 16);
-
-                if (checkinDate >= obonStart && checkinDate <= obonEnd) {
-                    console.log('🎋 お盆料金適用: 基本料金 ×1.5');
-                    basePrice *= 1.5; // 50% UP
-                } else {
-                    // 週末・祝日料金の計算 (お盆期間外のみ)
-                    const dayOfWeek = checkinDate.getDay(); // 0 = Sunday, 6 = Saturday
-
-                    // 金曜日 (5), 土曜日 (6), または祝前日 (isPreHoliday) にチェックインした場合に1.2倍
-                    if (dayOfWeek === 5 || dayOfWeek === 6 || isPreHoliday(checkinDate)) {
-                        basePrice *= 1.20; // 20% UP
-                    }
-                }
-            }
-
-            return Math.round(basePrice); // 端数処理
-        }
-
-        // --- 予約関連のロジック ---
-
-        /* ① GAS エンドポイント */
-        const ENDPOINT = "https://script.google.com/macros/s/AKfycbx38gteyFQ9LnYtAIP5iFI1x16QyknqiWn0Gm44ittEULRPRKURO-TAEjcwrmBWD8W2/exec";
-
-        // Holiday list for 2025 (YYYY-MM-DD format)
-        const HOLIDAYS_2025 = new Set([
-            '2025-01-01', '2025-01-13', '2025-02-11', '2025-02-23', '2025-02-24',
-            '2025-03-20', '2025-04-29', '2025-04-30', '2025-05-01', '2025-05-02',
-            '2025-05-03', '2025-05-04', '2025-05-05', '2025-05-06', '2025-07-21',
-            '2025-08-11', '2025-08-13', '2025-08-14', '2025-08-15', '2025-08-16',
-            '2025-09-15', '2025-09-23', '2025-10-13', '2025-11-03', '2025-11-23',
-            '2025-11-24', '2025-12-29', '2025-12-30', '2025-12-31'
-        ]);
-
-        // Helper function to format date to YYYY-MM-DD
-        function formatDateToYYYYMMDD(date) {
-            const year = date.getFullYear();
-            const month = String(date.getMonth() + 1).padStart(2, '0');
-            const day = String(date.getDate()).padStart(2, '0');
-            return `${year}-${month}-${day}`;
-        }
-
-        // Helper function to check if a date is a holiday
-        function isHoliday(date) {
-            return HOLIDAYS_2025.has(formatDateToYYYYMMDD(date));
-        }
-
-        // Helper function to check if the day after is a holiday (i.e., current day is pre-holiday)
-        function isPreHoliday(date) {
-            const nextDay = new Date(date);
-            nextDay.setDate(date.getDate() + 1);
-            return isHoliday(nextDay);
-        }
-
-        /* ② 空室検索ロジック */
-        async function searchAvailability(event) {
-            event.preventDefault();
-            const btn = event.target.querySelector('.search-btn');
-            if (btn.disabled) return;
-            btn.disabled = true;
-            btn.innerHTML = '検索中…';
-
-            const cin = document.getElementById('checkinDate').value;
-            const cout = document.getElementById('checkoutDate').value;
-            const guests = document.getElementById('guestCount').value;
-            const type = document.getElementById('roomType').value; // ユーザーが選択した部屋タイプ
-
-            // バリデーション
-            if (!guests || guests === '') {
-                showModal('入力エラー', '人数を選択してください。');
-                btn.disabled = false;
-                btn.innerHTML = '<svg><use xlink:href="#icon-search"/></svg> 検索する';
-                return;
-            }
-            if (!type) {
-                showModal('入力エラー', 'お部屋タイプを選択してください。');
-                btn.disabled = false;
-                btn.innerHTML = '<svg><use xlink:href="#icon-search"/></svg> 検索する';
-                return;
-            }
-
-            try {
-                // URLSearchParams を使用（CORSエラーを回避）
-                const formData = new URLSearchParams();
-                const allMinors = document.querySelector('input[name="allMinors"]:checked').value;
-                formData.append('data', JSON.stringify({
-                    action: 'search',
-                    cin: cin,
-                    cout: cout,
-                    guests: guests,
-                    type: type,
-                    allMinors: allMinors
-                }));
-
-                const response = await fetch(ENDPOINT, {
-                    method: 'POST',
-                    body: formData  // Content
-                });
-                
-                if (!response.ok) {
-                    let errorMsg = `サーバーとの通信に失敗しました (HTTP ${response.status})。`;
-                    try {
-                        const errorData = await response.json();
-                        errorMsg = errorData.msg || errorMsg;
-                    } catch (e) { /* JSONの解析に失敗した場合は、元のエラーメッセージを使用 */ }
-                    throw new Error(errorMsg);
-                }
-                
-                const data = await response.json();
-
-                if (!data.ok) {
-                    throw new Error(data.msg || 'サーバーでエラーが発生しました。');
-                }
-
-                if (data.rooms.length === 0) {
-                    showModal('満室です 😢', '残念ながらご指定の条件では空室がありません。<br>日程や人数を変えて再度お試しください。');
-                    return;
-                }
-
-                // 見つかった部屋から最初の1つを選択
-                const foundRoom = data.rooms[0];
-                
-                // 部屋IDに対応する詳細情報を取得
-                const selectedRoomDetails = ROOM_DETAILS[foundRoom.id];
-                if (!selectedRoomDetails) {
-                    throw new Error('選択された部屋が見つかりません。');
-                }
-
-                const perNightPrice = calculatePrice(foundRoom.id, guests, cin);
-
-                const checkinDate = new Date(cin);
-                const checkoutDate = new Date(cout);
-                const nights = Math.round((checkoutDate - checkinDate) / (1000 * 60 * 60 * 24));
-                const totalPrice = perNightPrice * nights;
-
-                const html = `
-                    <b>空室が見つかりました!</b><br>
-                    お部屋: ${foundRoom.name}<br>
-                    定員: ${foundRoom.capacity} 名様まで<br>
-                    ${foundRoom.type === 'twin' ? 'セミダブルベッド1つを2名で共用いただく形になります。<br>' : ''}
-                    ご宿泊料金: <b>¥${totalPrice.toLocaleString()}</b> (${guests}名様ご利用 / ${nights}泊)<br><br>
-                    <p>このお部屋で予約手続きに進みますか？</p>
-                `;
-                const footer = `<button class="btn btn-primary" onclick="bookNow('${foundRoom.id}', ${totalPrice})">この部屋を予約する</button> <button class="btn modal-close-btn" onclick="closeModal()">キャンセル</button>`;
-                showModal('検索結果', html, footer);
-
-            } catch (err) {
-                showModal('検索エラー', `検索中にエラーが発生しました。<br><small>詳細: ${err.message}</small><br><br>時間をおいて再度お試しください。`);
-                console.error('検索エラー:', err);
-            } finally {
-                btn.disabled = false;
-                btn.innerHTML = '<svg><use xlink:href="#icon-search"/></svg> 検索する';
-            }
-        }
-
-        /* ③ 予約確定ロジック */
-        async function bookNow(roomId, price) {
-            closeModal(); 
-            // 予約情報をURLパラメータとして渡して確認ページへリダイレクト
-            const checkinDate = document.getElementById('checkinDate').value;
-            const checkoutDate = document.getElementById('checkoutDate').value;
-            const guests = document.getElementById('guestCount').value;
-            const roomType = document.getElementById('roomType').value;
-
-            const params = new URLSearchParams({
-                roomId: roomId,
-                price: price,
-                checkin: checkinDate,
-                checkout: checkoutDate,
-                guests: guests,
-                roomType: roomType,
-                allMinors: document.querySelector('input[name="allMinors"]:checked').value
-            }).toString();
-
-            window.location.href = `reservation-confirmation.html?${params}`;
-        }
-
-        // --- その他のUI操作関数 ---
-        function openLightGallery(galleryId) {
-            // この機能は現在使用していませんが、将来のために残しておきます
         }
 
         function openChat() {
-            const chatBotUrl = "./chatbot.html?v=20260430-phone";
+            const iframe = document.createElement('iframe');
+            iframe.src = './chatbot.html?v=20260430-phone';
+            iframe.title = 'ホワイトホテル鎌倉 チャットボット';
+            iframe.width = '100%';
+            iframe.height = '100%';
+            iframe.frameBorder = '0';
+            iframe.style.cssText = 'border: none; border-radius: 8px; height: 100%; min-height: 70vh;';
 
-            const iframeHtml = `
-                <iframe 
-                    src="${chatBotUrl}" 
-                    width="100%" 
-                    height="100%"
-                    frameborder="0" 
-                    style="border: none; border-radius: 8px; height: 100%; min-height: 70vh;">
-                </iframe>
-                <p style="font-size: 0.8rem; color: #666; margin-top: 10px; text-align: center;">
-                    上記チャットで解決しない場合は、直接お電話またはメールでお問い合わせください。<br>
-                    <a href="tel:09032530423">090-3253-0423</a> または <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
-                </p>
-            `;
-            showModal('', iframeHtml, '<button class="btn modal-close-btn" onclick="closeModal()">閉じる</button>');
+            const note = document.createElement('p');
+            note.style.cssText = 'font-size: 0.8rem; color: #666; margin-top: 10px; text-align: center;';
+            note.append('上記チャットで解決しない場合は、直接お電話またはメールでお問い合わせください。', document.createElement('br'));
+            const telLink = document.createElement('a');
+            telLink.href = 'tel:09032530423';
+            telLink.textContent = '090-3253-0423';
+            const mailLink = document.createElement('a');
+            mailLink.href = 'mailto:white-hotel@archi-prisma.co.jp';
+            mailLink.textContent = 'white-hotel@archi-prisma.co.jp';
+            note.append(telLink, ' または ', mailLink);
+
+            showModal('', [iframe, note]);
         }
-
-        function selectRoomType(index) {
-            const roomTypeEl = document.getElementById('roomType');
-            const roomValues = ['room-A', 'room-B', 'room-C', 'room-D']; // 部屋のvalue値の配列
-            if (index >= 0 && index < roomValues.length) {
-                roomTypeEl.value = roomValues[index];
-                // 人数選択肢も更新
-                const event = new Event('change');
-                roomTypeEl.dispatchEvent(event);
-            }
-        }
-
-        
 
         // --- グローバル初期化ガード ---
         window.appInitialized = window.appInitialized || false;
@@ -1448,77 +1235,6 @@
             };
             window.addEventListener('scroll', handleScroll, { passive: true });
             handleScroll();
-
-            // 人数と部屋タイプの連動ロジック
-            const guestCountSelect = document.getElementById('guestCount');
-            const roomTypeSelect = document.getElementById('roomType');
-
-            // 旧予約フォームが存在する場合だけ連動処理を有効化
-            if (guestCountSelect && roomTypeSelect) {
-            guestCountSelect.addEventListener('change', function() {
-                const selectedGuests = parseInt(this.value) || 0;
-                const roomOptions = roomTypeSelect.querySelectorAll('option[data-capacity]');
-                
-                roomOptions.forEach(option => {
-                    const roomCapacity = parseInt(option.getAttribute('data-capacity'));
-                    if (selectedGuests > roomCapacity) {
-                        option.disabled = true;
-                        option.style.color = '#ccc';
-                    } else {
-                        option.disabled = false;
-                        option.style.color = '';
-                    }
-                });
-
-                // 現在選択されている部屋が定員不足の場合はリセット
-                const currentRoom = roomTypeSelect.value;
-                if (currentRoom) {
-                    const currentOption = roomTypeSelect.querySelector(`option[value="${currentRoom}"]`);
-                    const currentCapacity = parseInt(currentOption?.getAttribute('data-capacity') || 0);
-                    if (selectedGuests > currentCapacity) {
-                        roomTypeSelect.value = '';
-                    }
-                }
-            });
-
-            // 部屋タイプ変更時：人数の最大値を制限
-            roomTypeSelect.addEventListener('change', function() {
-                const selectedRoom = this.value;
-                
-                // まず全ての人数選択肢を有効にリセット
-                const allGuestOptions = guestCountSelect.querySelectorAll('option');
-                allGuestOptions.forEach(option => {
-                    if (option.value) {
-                        option.disabled = false;
-                        option.style.color = '';
-                        option.style.backgroundColor = '';
-                    }
-                });
-                
-                if (selectedRoom) {
-                    const selectedOption = this.querySelector(`option[value="${selectedRoom}"]`);
-                    const maxCapacity = parseInt(selectedOption?.getAttribute('data-capacity') || 3);
-                    
-                    // 人数選択肢を更新
-                    const guestOptions = guestCountSelect.querySelectorAll('option');
-                    guestOptions.forEach(option => {
-                        const guestValue = parseInt(option.value);
-                        if (guestValue && guestValue > maxCapacity) {
-                            option.disabled = true;
-                            option.style.color = '#ccc';
-                            option.style.backgroundColor = '#f5f5f5';
-                        }
-                    });
-
-                    // 現在選択されている人数が部屋の定員を超えている場合はリセット
-                    const currentGuests = parseInt(guestCountSelect.value) || 0;
-                    if (currentGuests > maxCapacity) {
-                        guestCountSelect.value = '1'; // デフォルトの1名に戻す
-                    }
-                }
-            });
-            }
-
 
             // Mobile Menu
             const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -1553,61 +1269,6 @@
                     }
                 });
             });
-
-            
-            // Date Picker
-            const today = new Date();
-            const tomorrow = new Date(today);
-            tomorrow.setDate(tomorrow.getDate() + 1);
-            const formatDate = (date) => date.toISOString().split('T')[0];
-            const checkinDateEl = document.getElementById('checkinDate');
-            const checkoutDateEl = document.getElementById('checkoutDate');
-
-            // 初期ロード時に日付を設定
-            if (checkinDateEl && checkoutDateEl) {
-                checkinDateEl.min = formatDate(today);
-                checkinDateEl.max = '2027-10-14';
-                checkinDateEl.value = formatDate(today);
-            }
-            if (checkoutDateEl) {
-                checkoutDateEl.min = formatDate(tomorrow);
-                checkoutDateEl.max = '2027-10-15';
-                checkoutDateEl.value = formatDate(tomorrow);
-            }
-
-            // チェックイン日変更時のチェックアウト日自動調整
-            if (checkinDateEl) {
-                checkinDateEl.addEventListener('change', function() {
-                    const checkinDate = new Date(this.value);
-                    const nextDay = new Date(checkinDate);
-                    nextDay.setDate(nextDay.getDate() + 1);
-                    const nextDayStr = formatDate(nextDay);
-                    checkoutDateEl.min = nextDayStr;
-                    if (checkoutDateEl.value <= this.value) {
-                        checkoutDateEl.value = nextDayStr;
-                    }
-                });
-            }
-
-            // 未成年者同意書セクションの表示/非表示
-            const allMinorsRadios = document.querySelectorAll('input[name="allMinors"]');
-            const minorConsentSection = document.getElementById('minorConsentSection');
-            const allMinorsYes = document.getElementById('allMinorsYes');
-
-            const toggleMinorConsentSection = () => {
-                if (allMinorsYes.checked) {
-                    minorConsentSection.style.display = 'block';
-                } else {
-                    minorConsentSection.style.display = 'none';
-                }
-            };
-
-            if (allMinorsYes && minorConsentSection) {
-                allMinorsRadios.forEach(radio => {
-                    radio.addEventListener('change', toggleMinorConsentSection);
-                });
-                toggleMinorConsentSection(); // 初期表示
-            }
 
             // FAQ
             const faqContainer = document.getElementById('faqContainer');

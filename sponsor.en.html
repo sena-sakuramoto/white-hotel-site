@@ -11,6 +11,8 @@
       gtag('config', 'G-6HLY44XNBP');
     </script>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sponsorship Opportunities | White Hotel Kamakura</title>
     <meta name="description" content="Sponsorship opportunities for White Hotel Kamakura. Support the regeneration project of a 50-year-old inn by our young architect team.">
@@ -20,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
 </head>
 <body class="subpage-body sponsor-coming-soon-page">
     <div class="sponsor-coming-soon-overlay" role="status" aria-live="polite">
@@ -31,7 +33,7 @@
             <h3 class="modal-header" id="modalTitle"></h3>
             <div class="modal-body" id="modalMessage"></div>
             <div class="modal-footer" id="modalFooter">
-                <button class="btn modal-close-btn" onclick="closeModal()">Close</button>
+                <button type="button" class="btn modal-close-btn">Close</button>
             </div>
         </div>
     </div>
@@ -54,7 +56,7 @@
                     <a href="flower-shop.html" class="nav-link">Flowers</a>
                     <a href="blog.html" class="nav-link">Blog</a>
                     
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Check availability and rates on Booking.com</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Check availability and rates on Booking.com</a>
                     <div class="language-switcher">
                         <a href="/sponsor.html" class="lang-link">JP</a>
                         <span>/</span>
@@ -81,7 +83,7 @@
         <a href="flower-shop.html" class="mobile-nav-link">Flowers</a>
         <a href="blog.html" class="mobile-nav-link">Blog</a>
         
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Check availability and rates on Booking.com</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Check availability and rates on Booking.com</a>
     </div>
 
     <main class="sponsor-main">
@@ -191,7 +193,7 @@
                     <div class="sponsor-block-content">
                         <p class="contact-intro">Companies interested in sponsorship opportunities, please feel free to contact us using the form below.</p>
                         
-                        <form class="sponsor-form" id="sponsorForm" onsubmit="handleSponsorSubmit(event)">
+                        <form class="sponsor-form" id="sponsorForm" method="post" action="#">
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="companyName" class="form-label">Company Name <span class="required">*</span></label>
@@ -274,10 +276,10 @@
                         Email: <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
                     </p>
                     <p style="margin-top: 0.75rem;">
-                        Hotel Operator (Entrusted): <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener">Archi-Prisma Design Works</a>
+                        Hotel Operator (Entrusted): <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" class="keep-together">Archi-Prisma Design Works</a>
                     </p>
                     <div class="social-links">
-                        <a href="https://www.instagram.com/suz.u3n.chu/" target="_blank" class="social-link" aria-label="Instagram">
+                        <a href="https://www.instagram.com/suz.u3n.chu/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
                             <svg><use xlink:href="#icon-instagram"/></svg>
                         </a>
                     </div>
@@ -307,7 +309,7 @@
         </div>
     </footer>
 
-    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-2"></script>
     <script>
         // Global variables and constants
         const modal = document.getElementById('customModal');
@@ -316,11 +318,24 @@
         const modalFooter = document.getElementById('modalFooter');
 
         // Modal display/hide
-        const showModal = (title, message, footerContent = '<button class="btn modal-close-btn" onclick="closeModal()">Close</button>') => {
+        const showModal = (title, message, footerNodes = null) => {
             if (!modal || !modalTitle || !modalMessage || !modalFooter) return;
             modalTitle.textContent = title;
-            modalMessage.innerHTML = message;
-            modalFooter.innerHTML = footerContent;
+            if (typeof message === 'string') {
+                modalMessage.innerHTML = message;
+            } else if (message instanceof Node) {
+                modalMessage.replaceChildren(message);
+            }
+            if (Array.isArray(footerNodes) && footerNodes.length > 0) {
+                modalFooter.replaceChildren(...footerNodes);
+            } else {
+                const closeBtn = document.createElement('button');
+                closeBtn.type = 'button';
+                closeBtn.className = 'btn modal-close-btn';
+                closeBtn.textContent = 'Close';
+                closeBtn.addEventListener('click', closeModal);
+                modalFooter.replaceChildren(closeBtn);
+            }
             modal.classList.add('active');
         };
 
@@ -347,37 +362,54 @@
             // Sample data - add actual sponsors here when available
         ];
 
+        function isSafeAssetUrl(url) {
+            if (typeof url !== 'string') return false;
+            return /^https:\/\//i.test(url) || /^images\//i.test(url);
+        }
+
         function initializeSponsorList() {
             const sponsorGrid = document.getElementById('sponsorGrid');
             if (!sponsorGrid) return;
 
             if (sponsorList.length === 0) {
-                sponsorGrid.innerHTML = '<p style="text-align: center; color: var(--text-secondary); grid-column: 1 / -1;">We are currently seeking sponsor companies.</p>';
+                const emptyMsg = document.createElement('p');
+                emptyMsg.style.textAlign = 'center';
+                emptyMsg.style.color = 'var(--text-secondary)';
+                emptyMsg.style.gridColumn = '1 / -1';
+                emptyMsg.textContent = 'We are currently seeking sponsor companies.';
+                sponsorGrid.replaceChildren(emptyMsg);
                 return;
             }
 
-            sponsorGrid.innerHTML = sponsorList.map(sponsor => {
-                if (sponsor.logo) {
-                    return `
-                        <div class="sponsor-item">
-                            <img src="${escapeHtml(sponsor.logo)}" alt="${escapeHtml(sponsor.name)}" class="sponsor-logo">
-                            <div class="sponsor-name">${escapeHtml(sponsor.name)}</div>
-                        </div>
-                    `;
+            const cards = sponsorList.map(sponsor => {
+                const item = document.createElement('div');
+                item.className = 'sponsor-item';
+                if (sponsor.logo && isSafeAssetUrl(sponsor.logo)) {
+                    const img = document.createElement('img');
+                    img.src = sponsor.logo;
+                    img.alt = sponsor.name || '';
+                    img.className = 'sponsor-logo';
+                    const nameEl = document.createElement('div');
+                    nameEl.className = 'sponsor-name';
+                    nameEl.textContent = sponsor.name || '';
+                    item.append(img, nameEl);
                 } else {
-                    return `
-                        <div class="sponsor-item">
-                            <div class="sponsor-text-badge">${escapeHtml(sponsor.name)}</div>
-                        </div>
-                    `;
+                    const badge = document.createElement('div');
+                    badge.className = 'sponsor-text-badge';
+                    badge.textContent = sponsor.name || '';
+                    item.appendChild(badge);
                 }
-            }).join('');
+                return item;
+            });
+            sponsorGrid.replaceChildren(...cards);
         }
 
         // Sponsor form processing
         function initializeSponsorForm() {
             const form = document.getElementById('sponsorForm');
             if (!form) return;
+
+            form.addEventListener('submit', handleSponsorSubmit);
 
             const requiredFields = ['companyName', 'contactName', 'email', 'plan'];
             requiredFields.forEach(fieldId => {
@@ -477,12 +509,19 @@
                 </p>
             `;
             
-            const confirmFooter = `
-                <button class="btn btn-primary" onclick="sendSponsorEmail(${JSON.stringify(formData).replace(/"/g, '&quot;')})">Send</button>
-                <button class="btn modal-close-btn" onclick="closeModal()">Cancel</button>
-            `;
-            
-            showModal('Confirm Inquiry Details', confirmMessage, confirmFooter);
+            const sendBtn = document.createElement('button');
+            sendBtn.type = 'button';
+            sendBtn.className = 'btn btn-primary';
+            sendBtn.textContent = 'Send';
+            sendBtn.addEventListener('click', () => sendSponsorEmail(formData));
+
+            const cancelBtn = document.createElement('button');
+            cancelBtn.type = 'button';
+            cancelBtn.className = 'btn modal-close-btn';
+            cancelBtn.textContent = 'Cancel';
+            cancelBtn.addEventListener('click', closeModal);
+
+            showModal('Confirm Inquiry Details', confirmMessage, [sendBtn, cancelBtn]);
             
             trackEvent('sponsor-submit', {
                 plan: formData.plan
