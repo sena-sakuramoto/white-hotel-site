@@ -16,8 +16,11 @@
     <meta name="description" content="ホワイトホテル鎌倉のスポンサーシップについて。築50年の宿を再生する若手建築家チームのプロジェクトにご協賛いただける企業様を募集しています。">
     <link rel="canonical" href="https://whitehotel-kamakura.jp/sponsor.html">
     <link rel="icon" type="image/png" href="images/opt/favicon-64.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-    <link rel="stylesheet" href="style.css?v=20260721-4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261213-1">
 </head>
 <body class="subpage-body sponsor-coming-soon-page">
     <div class="sponsor-coming-soon-overlay" role="status" aria-live="polite">
@@ -304,7 +307,7 @@
         </div>
     </footer>
 
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
     <script>
         // --- グローバル変数・定数 ---
         const modal = document.getElementById('customModal');
@@ -612,17 +615,6 @@ ${formData.email}
 
         // --- アプリケーションの実行 ---
         document.addEventListener('DOMContentLoaded', initializeApp);
-        
-        // AOS初期化
-        window.addEventListener('load', () => {
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 800,
-                    easing: 'ease-in-out',
-                    once: true
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -10,7 +10,11 @@
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://white-hotel.archi-prisma.co.jp/images/2026/flower-shop.jpg">
     <link rel="canonical" href="https://white-hotel.archi-prisma.co.jp/flower-shop.html">
-    <link rel="stylesheet" href="style.css?v=20260721-4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261213-1">
     <style>
         .flower-page{padding:120px 0 70px;background:#faf8f4;min-height:100vh}.flower-hero,.flower-block{max-width:960px;margin:0 auto;padding:0 24px}.flower-hero{text-align:center}.flower-kicker{letter-spacing:.16em;color:#6f8063;font-weight:700}.flower-hero h1{font-size:clamp(2rem,6vw,3.5rem);margin:.6rem 0 1rem}.flower-lead{font-size:1.08rem;line-height:2;color:#555}.flower-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:40px 0 18px}.flower-gallery img{width:100%;height:340px;object-fit:cover;border-radius:14px}.flower-product-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start;margin:0 0 40px}.flower-product-gallery figure{margin:0;aspect-ratio:17/12;overflow:hidden;border-radius:14px}.flower-product-gallery img{display:block;width:100%;height:100%;object-fit:cover}.flower-block{background:#fff;border-radius:16px;padding:32px;margin-top:24px}.flower-block h2{margin-top:0}.flower-info{display:grid;grid-template-columns:10rem 1fr;gap:12px 24px}.flower-info dt{font-weight:700}.flower-info dd{margin:0}.flower-back{display:inline-block;margin-top:30px;color:#5b6d52}@media(max-width:600px){.flower-product-gallery{grid-template-columns:1fr}.flower-info{grid-template-columns:1fr;gap:5px}.flower-info dd{margin-bottom:14px}.mobile-menu .mobile-nav-link{padding-left:.75rem;padding-right:.75rem;text-align:center;line-height:1.5;white-space:normal;overflow-wrap:anywhere}}
     </style>
@@ -58,18 +62,18 @@
             <h1>アートフラワーショップ花木秀</h1>
             <p class="flower-lead">ホワイトホテル鎌倉の1階エントランスにある、小さなフラワーショップです。宿泊される方だけでなく、地域の方や鎌倉を訪れた方にも、どなたでもお立ち寄りいただけます。</p>
             <div class="flower-gallery">
-                <img src="images/opt/flower-shop.webp" alt="アートフラワーショップ花木秀の販売コーナー" decoding="async">
-                <img src="images/opt/flower-display.webp" alt="ドライフラワーの商品ディスプレイ" decoding="async">
+                <img src="images/opt/flower-shop.webp" alt="アートフラワーショップ花木秀の販売コーナー" width="960" height="720" decoding="async">
+                <img src="images/opt/flower-display.webp" alt="ドライフラワーの商品ディスプレイ" width="720" height="960" decoding="async">
             </div>
             <div class="flower-product-gallery" aria-label="取扱商品と作品の紹介">
                 <figure>
-                    <img src="images/opt/flower-hanachozu-red-roses.webp" alt="赤いバラを中心にした花手水" loading="lazy" decoding="async">
+                    <img src="images/opt/flower-hanachozu-red-roses.webp" alt="赤いバラを中心にした花手水" width="720" height="900" loading="lazy" decoding="async">
                 </figure>
                 <figure>
-                    <img src="images/opt/flower-basket-nadeshiko.webp" alt="ナデシコを使ったバスケットの生花寄せ植え" loading="lazy" decoding="async">
+                    <img src="images/opt/flower-basket-nadeshiko.webp" alt="ナデシコを使ったバスケットの生花寄せ植え" width="840" height="660" loading="lazy" decoding="async">
                 </figure>
                 <figure>
-                    <img src="images/opt/flower-wreath-display.webp" alt="店内に並ぶ色とりどりのフラワーリース" loading="lazy" decoding="async">
+                    <img src="images/opt/flower-wreath-display.webp" alt="店内に並ぶ色とりどりのフラワーリース" width="960" height="720" loading="lazy" decoding="async">
                 </figure>
             </div>
         </section>
@@ -94,6 +98,7 @@
             <a class="flower-back" href="index.html">← ホームへ戻る</a>
         </section>
     </main>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
     <script>
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');

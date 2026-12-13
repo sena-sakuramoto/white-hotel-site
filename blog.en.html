@@ -27,7 +27,11 @@
     <meta name="twitter:image" content="https://white-hotel.archi-prisma.co.jp/images/blog-og-image.jpg">
     <link rel="canonical" href="https://white-hotel.archi-prisma.co.jp/blog.en.html">
     <link rel="icon" type="image/png" href="images/opt/favicon-64.png">
-    <link rel="stylesheet" href="style.css?v=20260721-4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261213-1">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -450,11 +454,6 @@
         <a href="index.en.html" class="back-link">← Back to Home</a>
     </main>
 
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/swiper/8.4.5/swiper-bundle.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/zoom/lg-zoom.min.js"></script>
     <script>
         // Mobile menu toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -586,29 +585,6 @@
             post.addEventListener('mouseleave', function() {
                 this.style.transform = 'translateY(-2px)';
             });
-        });
-
-        // AOS initialization
-        try {
-            if (typeof AOS !== 'undefined') {
-                AOS.init({ 
-                    duration: 800, 
-                    easing: 'ease-out-quart', 
-                    once: true,
-                    offset: 100
-                });
-            }
-        } catch (e) { 
-            console.error("AOS initialization failed:", e); 
-        }
-
-        // Loading animation
-        window.addEventListener('load', function() {
-            document.body.style.opacity = '0';
-            document.body.style.transition = 'opacity 0.3s ease';
-            setTimeout(() => {
-                document.body.style.opacity = '1';
-            }, 100);
         });
 
         // Active sidebar link management
