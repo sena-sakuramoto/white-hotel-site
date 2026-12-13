@@ -25,16 +25,16 @@
     <link rel="canonical" href="https://white-hotel.archi-prisma.co.jp/index.en.html">
     <link rel="alternate" hreflang="ja" href="https://white-hotel.archi-prisma.co.jp/index.html">
     <link rel="alternate" hreflang="en" href="https://white-hotel.archi-prisma.co.jp/index.en.html">
-    <link rel="preload" href="images/opt/hero-poster.webp" as="image" type="image/webp">
+    <link rel="preload" href="images/opt/hero-poster-mobile.webp" as="image" type="image/webp" media="(max-width: 768px)" fetchpriority="high">
+    <link rel="preload" href="images/opt/hero-poster.webp" as="image" type="image/webp" media="(min-width: 769px)" fetchpriority="high">
     <link rel="icon" type="image/png" href="images/opt/favicon-64.png">
     <link rel="apple-touch-icon" href="images/opt/apple-touch-icon.png">
-    
-    <link rel="preload" href="style.css?v=20260721-4" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="style.css?v=20260721-4"></noscript>
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+
+    <link rel="stylesheet" href="style.css?v=20261213-1">
 </head>
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
@@ -124,9 +124,10 @@
     <main>
         <section id="home" class="hero">
             <video class="hero-video" autoplay loop muted playsinline preload="none" poster="images/opt/hero-poster.webp">
-                <source data-src="movies/hero-video-opt.mp4" type="video/mp4">
+                <source data-src="movies/hero-video-opt.mp4" data-src-mobile="movies/hero-video-mobile.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
+            <script>if(window.innerWidth<=768){var hv=document.querySelector('.hero-video');if(hv)hv.poster='images/opt/hero-poster-mobile.webp';}</script>
             <div class="hero-bg"></div>
             <div class="container">
                 <div class="hero-content">
@@ -155,264 +156,6 @@
             </div>
         </section>
 
-        <style>
-.coming-soon-container {
-    text-align: center;
-    padding: 4rem 1rem;
-    background-color: var(--bg-offwhite);
-    border-radius: 20px;
-}
-
-.coming-soon-container h3 {
-    font-size: 2rem;
-    color: var(--primary-color);
-    margin-bottom: 1rem;
-}
-
-.coming-soon-container p {
-    font-size: 1.1rem;
-    color: var(--text-secondary);
-    margin-bottom: 2rem;
-    line-height: 1.8;
-}
-
-.social-links-video {
-    display: flex;
-    justify-content: center;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-}
-
-.social-link-video {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.8rem;
-    padding: 0.8rem 1.8rem;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: 700;
-    transition: var(--transition-smooth);
-    color: var(--white);
-}
-
-.social-link-video.instagram {
-    background: #E1306C;
-}
-
-.social-link-video.tiktok {
-    background: #000000;
-}
-
-.social-link-video:hover {
-    transform: translateY(-3px);
-    opacity: 0.9;
-}
-
-.social-link-video svg {
-    width: 22px;
-    height: 22px;
-    fill: currentColor;
-}
-
-/* TikTok動画スライダーのスタイル */
-.tiktok-slider-container {
-    position: relative;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 50px;
-}
-
-.tiktok-slider {
-    display: flex;
-    overflow-x: auto;
-    scroll-behavior: smooth;
-    gap: 20px;
-    padding: 20px 0;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-}
-
-.tiktok-slider::-webkit-scrollbar {
-    display: none;
-}
-
-.tiktok-video-card {
-    flex: 0 0 350px;
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.tiktok-video-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
-}
-
-.tiktok-video-card.featured {
-    border: 3px solid #ff0050;
-    position: relative;
-}
-
-.tiktok-video-card.featured::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -3px;
-    right: -3px;
-    bottom: -3px;
-    background: linear-gradient(45deg, #ff0050, #ff4081, #ff0050);
-    border-radius: 18px;
-    z-index: -1;
-    animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-    0% { opacity: 1; }
-    50% { opacity: 0.7; }
-    100% { opacity: 1; }
-}
-
-.video-embed {
-    width: 100%;
-    height: 600px;
-    position: relative;
-}
-
-.video-embed iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
-.video-info {
-    padding: 15px;
-    text-align: center;
-}
-
-.featured-badge {
-    background: linear-gradient(45deg, #ff0050, #ff4081);
-    color: white;
-    padding: 8px 16px;
-    border-radius: 20px;
-    font-size: 14px;
-    font-weight: bold;
-    display: inline-block;
-    margin-bottom: 8px;
-    animation: glow 2s infinite alternate;
-}
-
-@keyframes glow {
-    from { box-shadow: 0 0 10px rgba(255,0,80,0.5); }
-    to { box-shadow: 0 0 20px rgba(255,0,80,0.8); }
-}
-
-.video-info p {
-    margin: 0;
-    color: #666;
-    font-size: 14px;
-}
-
-.slider-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(255,255,255,0.9);
-    border: none;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    cursor: pointer;
-    font-size: 24px;
-    color: #333;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    transition: all 0.3s ease;
-    z-index: 10;
-}
-
-.slider-btn:hover {
-    background: white;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-    transform: translateY(-50%) scale(1.1);
-}
-
-.prev-btn {
-    left: 10px;
-}
-
-.next-btn {
-    right: 10px;
-}
-
-.slider-dots {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: #ddd;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.dot.active {
-    background: #ff0050;
-    transform: scale(1.2);
-}
-
-.dot:hover {
-    background: #ff4081;
-}
-
-/* レスポンシブ対応 */
-@media (max-width: 768px) {
-    .tiktok-slider-container {
-        padding: 0 20px;
-    }
-    
-    .tiktok-video-card {
-        flex: 0 0 280px;
-    }
-    
-    .video-embed {
-        height: 480px;
-    }
-    
-    .slider-btn {
-        width: 40px;
-        height: 40px;
-        font-size: 20px;
-    }
-    
-    .prev-btn {
-        left: 5px;
-    }
-    
-    .next-btn {
-        right: 5px;
-    }
-}
-
-@media (max-width: 480px) {
-    .tiktok-video-card {
-        flex: 0 0 250px;
-    }
-    
-    .video-embed {
-        height: 400px;
-    }
-    
-    .tiktok-slider-container {
-        padding: 0 10px;
-    }
-}
-</style>
         <section id="video-gallery" class="video-gallery-section" style="padding-bottom: 3rem;">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
@@ -622,7 +365,7 @@
                     <!-- Room A -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="100">
                         <div class="room-card-image gallery-trigger" data-room="a">
-                            <img src="images/opt/room-a.webp" alt="Room A with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-a.webp" alt="Room A with floral decoration" width="1448" height="1086" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -645,7 +388,7 @@
                     <!-- Room B -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="200">
                         <div class="room-card-image gallery-trigger" data-room="b">
-                            <img src="images/opt/room-b.webp" alt="Room B with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-b.webp" alt="Room B with floral decoration" width="1448" height="1086" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -668,7 +411,7 @@
                     <!-- Room C -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="300">
                         <div class="room-card-image gallery-trigger" data-room="c">
-                            <img src="images/opt/room-c.webp" alt="Room C with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-c.webp" alt="Room C with floral decoration" width="1448" height="1086" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -691,7 +434,7 @@
                     <!-- Room D -->
                     <div class="room-card" data-aos="fade-up" data-aos-delay="400">
                         <div class="room-card-image gallery-trigger" data-room="d">
-                            <img src="images/opt/room-d.webp" alt="Room D with floral decoration" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="images/opt/room-d.webp" alt="Room D with floral decoration" width="1427" height="1102" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
                             <div class="gallery-overlay"><svg><use xlink:href="#icon-expand"/></svg></div>
                         </div>
                         <div class="room-card-content">
@@ -719,7 +462,7 @@
                         <h3 class="floor-guide-title">Floor Guide</h3>
                         <p class="floor-guide-subtitle">Room locations and shared facilities guide</p>
                         <div class="floor-guide-wrapper">
-                            <img src="images/opt/floor-guide.webp" alt="White Hotel Kamakura Floor Guide" class="floor-guide-image" loading="lazy" decoding="async" onclick="openFloorGuide()">
+                            <img src="images/opt/floor-guide.webp" alt="White Hotel Kamakura Floor Guide" class="floor-guide-image" width="1400" height="1980" loading="lazy" decoding="async">
                             <div class="floor-guide-overlay">
                                 <svg class="expand-icon" viewBox="0 0 24 24">
                                     <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
@@ -742,8 +485,8 @@
                 </div>
                 <div class="service-card" data-aos="fade-up" style="max-width:900px;margin:0 auto;">
                     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.5rem;">
-                        <img src="images/opt/flower-shop.webp" alt="Flower shop inside White Hotel Kamakura" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
-                        <img src="images/opt/flower-display.webp" alt="Dried flower display" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
+                        <img src="images/opt/flower-shop.webp" alt="Flower shop inside White Hotel Kamakura" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
+                        <img src="images/opt/flower-display.webp" alt="Dried flower display" width="720" height="960" loading="lazy" decoding="async" style="width:100%;height:260px;object-fit:cover;border-radius:8px;">
                     </div>
                     <div class="service-card-content"><h3 class="service-card-title">Art Flower Shop Hanakishu</h3><p class="service-card-description home-flower-description"><span>The flower shop welcomes hotel guests, local residents, and visitors to Kamakura.</span><span>Seasonal flowers are also incorporated throughout the guest rooms and shared spaces.</span></p><p class="home-flower-action"><a href="flower-shop.html" class="btn btn-primary">Learn more about the flower shop</a></p></div>
                 </div>
@@ -847,7 +590,7 @@
                         </div>
                     </div>
                     <div class="interactive-map" data-aos="fade-left">
-                         <iframe id="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2716.9052598693493!2d139.54928662500606!3d35.31785059969351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601845c24760efcd%3A0x57b591a8af3a433!2z44Os44OH44Kj44O844K544Kk44OzIOODm-ODr-OCpOODiOODm-ODhuODqw!5e1!3m2!1sja!2sjp!4v1752052923352!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                         <iframe id="map-iframe" title="White Hotel Kamakura Map" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2716.9052598693493!2d139.54928662500606!3d35.31785059969351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601845c24760efcd%3A0x57b591a8af3a433!2z44Os44OH44Kj44O844K544Kk44OzIOODm-ODr-OCpOODiOODm-ODhuODqw!5e1!3m2!1sja!2sjp!4v1752052923352!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
             </div>
@@ -901,40 +644,40 @@
                                 <div class="reviews-gallery" id="reviewsGallery">
                                     <!-- Handwritten review images -->
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-00.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-00.webp" data-full="images/opt/reviews/review-00.webp" alt="Guest Review" width="520" height="862" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-01.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-01.webp" data-full="images/opt/reviews/review-01.webp" alt="Guest Review" width="520" height="766" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-02.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-02.webp" data-full="images/opt/reviews/review-02.webp" alt="Guest Review" width="520" height="763" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-03.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-03.webp" data-full="images/opt/reviews/review-03.webp" alt="Guest Review" width="520" height="757" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-04.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-04.webp" data-full="images/opt/reviews/review-04.webp" alt="Guest Review" width="520" height="764" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-05.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-05.webp" data-full="images/opt/reviews/review-05.webp" alt="Guest Review" width="520" height="783" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-06.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-06.webp" data-full="images/opt/reviews/review-06.webp" alt="Guest Review" width="520" height="757" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-07.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-07.webp" data-full="images/opt/reviews/review-07.webp" alt="Guest Review" width="520" height="751" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-08.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-08.webp" data-full="images/opt/reviews/review-08.webp" alt="Guest Review" width="520" height="757" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-09.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-09.webp" data-full="images/opt/reviews/review-09.webp" alt="Guest Review" width="520" height="758" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-10.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-10.webp" data-full="images/opt/reviews/review-10.webp" alt="Guest Review" width="520" height="772" loading="lazy" decoding="async">
                                     </div>
                                     <div class="review-image-slide">
-                                        <img src="images/opt/reviews/review-11.webp" alt="Guest Review" loading="lazy" decoding="async" onclick="openReviewLightbox(this.src)">
+                                        <img src="images/opt/reviews/thumb-11.webp" data-full="images/opt/reviews/review-11.webp" alt="Guest Review" width="520" height="760" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </div>
@@ -1129,32 +872,6 @@
         </section>
     </main>
 
-    <!-- Review Lightbox -->
-    <!-- Floor Guide Lightbox -->
-    <div class="floor-guide-lightbox" id="floorGuideLightbox" onclick="closeFloorGuide()">
-        <div class="floor-guide-lightbox-content">
-            <button class="floor-guide-close" onclick="closeFloorGuide()">&times;</button>
-            <img data-src="images/opt/floor-guide.webp" alt="White Hotel Kamakura Floor Guide">
-        </div>
-    </div>
-
-    <div class="review-lightbox" id="reviewLightbox" onclick="closeReviewLightbox()">
-        <span class="review-lightbox-close" onclick="closeReviewLightbox()">&times;</span>
-        <img id="lightboxImage" src="" alt="Guest Review">
-        
-        <!-- Lightbox Navigation -->
-        <button class="lightbox-nav lightbox-prev" onclick="navigateLightbox('prev')" id="lightboxPrev">
-            <svg viewBox="0 0 24 24">
-                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
-            </svg>
-        </button>
-        <button class="lightbox-nav lightbox-next" onclick="navigateLightbox('next')" id="lightboxNext">
-            <svg viewBox="0 0 24 24">
-                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
-            </svg>
-        </button>
-    </div>
-
     <!-- Sponsor CTA Section -->
     <section class="sponsor-cta-section">
         <div class="container">
@@ -1227,10 +944,7 @@
         </div>
     </div>
 
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/plugins/zoom/lg-zoom.min.js"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
 
     <script>
         function loadTikTok(placeholder) {
@@ -1253,19 +967,50 @@
 
         document.addEventListener('DOMContentLoaded', function() {
             const video = document.querySelector('.hero-video');
-            if (video && !(navigator.connection && navigator.connection.saveData)) {
+            const conn = navigator.connection;
+            const saveData = conn && (conn.saveData || conn.effectiveType === '2g' || conn.effectiveType === 'slow-2g');
+            const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            if (video && !saveData && !reduceMotion) {
                 const startHeroVideo = () => {
                     const source = video.querySelector('source[data-src]');
                     if (source && !source.getAttribute('src')) {
-                        source.src = source.dataset.src;
+                        const isMobile = window.innerWidth <= 768;
+                        source.src = (isMobile && source.dataset.srcMobile) ? source.dataset.srcMobile : source.dataset.src;
                     }
                     video.load();
                     const playPromise = video.play();
                     if (playPromise && typeof playPromise.catch === 'function') {
                         playPromise.catch(() => {});
                     }
+                    if ('IntersectionObserver' in window) {
+                        const heroEl = document.getElementById('home');
+                        if (heroEl) {
+                            const heroObserver = new IntersectionObserver((entries) => {
+                                const visible = entries.some((e) => e.isIntersecting);
+                                if (visible) {
+                                    const p = video.play();
+                                    if (p && typeof p.catch === 'function') p.catch(() => {});
+                                } else {
+                                    video.pause();
+                                }
+                            }, { threshold: 0.05 });
+                            heroObserver.observe(heroEl);
+                        }
+                    }
                 };
-                requestAnimationFrame(() => setTimeout(startHeroVideo, 150));
+                const scheduleHeroVideo = () => {
+                    if ('requestIdleCallback' in window) {
+                        requestIdleCallback(startHeroVideo, { timeout: 1200 });
+                    } else {
+                        setTimeout(startHeroVideo, 300);
+                    }
+                };
+                if (document.readyState === 'complete') {
+                    scheduleHeroVideo();
+                } else {
+                    window.addEventListener('load', scheduleHeroVideo, { once: true });
+                }
             }
 
             const tiktokSection = document.getElementById('tiktok-videos');
@@ -1309,6 +1054,27 @@
                     bgObserver.observe(albumGrid);
                 } else {
                     loadAlbumImages();
+                }
+            }
+
+            const mapIframe = document.getElementById('map-iframe');
+            if (mapIframe && mapIframe.dataset.src && !mapIframe.getAttribute('src')) {
+                const loadMap = () => {
+                    if (!mapIframe.getAttribute('src')) {
+                        mapIframe.src = mapIframe.dataset.src;
+                    }
+                };
+                if ('IntersectionObserver' in window) {
+                    const mapObserver = new IntersectionObserver((entries) => {
+                        if (entries.some((e) => e.isIntersecting)) {
+                            loadMap();
+                            mapObserver.disconnect();
+                        }
+                    }, { rootMargin: '250px 0px' });
+                    mapObserver.observe(mapIframe);
+                    window._mapObserver = mapObserver;
+                } else {
+                    loadMap();
                 }
             }
         });
@@ -1371,87 +1137,6 @@
                 nextBtn.disabled = isAtEnd;
             }
         }
-
-        // Review images array for navigation
-        const reviewImages = [
-            'images/opt/reviews/review-00.webp',
-            'images/opt/reviews/review-01.webp',
-            'images/opt/reviews/review-02.webp',
-            'images/opt/reviews/review-03.webp',
-            'images/opt/reviews/review-04.webp',
-            'images/opt/reviews/review-05.webp',
-            'images/opt/reviews/review-06.webp',
-            'images/opt/reviews/review-07.webp',
-            'images/opt/reviews/review-08.webp',
-            'images/opt/reviews/review-09.webp',
-            'images/opt/reviews/review-10.webp',
-            'images/opt/reviews/review-11.webp'
-        ];
-        let currentImageIndex = 0;
-
-        // Review lightbox functions
-        function openReviewLightbox(imageSrc) {
-            if (event) event.stopPropagation();
-            const lightbox = document.getElementById('reviewLightbox');
-            const lightboxImage = document.getElementById('lightboxImage');
-            
-            if (lightbox && lightboxImage) {
-                const foundIdx = reviewImages.findIndex(p => imageSrc.endsWith(p));
-                currentImageIndex = foundIdx !== -1 ? foundIdx : 0;
-                
-                lightboxImage.src = reviewImages[currentImageIndex];
-                lightbox.classList.add('active');
-                document.body.style.overflow = 'hidden';
-                
-                updateLightboxButtons();
-            }
-        }
-
-        function closeReviewLightbox() {
-            const lightbox = document.getElementById('reviewLightbox');
-            lightbox.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-
-        function navigateLightbox(direction) {
-            if (event) event.stopPropagation();
-            
-            if (direction === 'next' && currentImageIndex < reviewImages.length - 1) {
-                currentImageIndex++;
-            } else if (direction === 'prev' && currentImageIndex > 0) {
-                currentImageIndex--;
-            }
-            
-            const lightboxImage = document.getElementById('lightboxImage');
-            if (lightboxImage) {
-                lightboxImage.src = reviewImages[currentImageIndex];
-                updateLightboxButtons();
-            }
-        }
-
-        function updateLightboxButtons() {
-            const prevBtn = document.getElementById('lightboxPrev');
-            const nextBtn = document.getElementById('lightboxNext');
-            
-            if (prevBtn && nextBtn) {
-                prevBtn.style.display = currentImageIndex > 0 ? 'flex' : 'none';
-                nextBtn.style.display = currentImageIndex < reviewImages.length - 1 ? 'flex' : 'none';
-            }
-        }
-
-        // Add keyboard navigation for lightbox
-        document.addEventListener('keydown', function(e) {
-            const lightbox = document.getElementById('reviewLightbox');
-            if (lightbox && lightbox.classList.contains('active')) {
-                if (e.key === 'Escape') {
-                    closeReviewLightbox();
-                } else if (e.key === 'ArrowRight') {
-                    navigateLightbox('next');
-                } else if (e.key === 'ArrowLeft') {
-                    navigateLightbox('prev');
-                }
-            }
-        });
         
         // Initialize navigation buttons on page load
         document.addEventListener('DOMContentLoaded', function() {
@@ -1462,7 +1147,7 @@
             // Update buttons on scroll
             const container = document.getElementById('reviewsContainer');
             if (container) {
-                container.addEventListener('scroll', updateNavigationButtons);
+                container.addEventListener('scroll', updateNavigationButtons, { passive: true });
             }
         });
         
@@ -1950,11 +1635,15 @@
                     item.classList.add('active');
                     const query = item.dataset.locationQuery;
                     if (query) {
+                        if (window._mapObserver) {
+                            window._mapObserver.disconnect();
+                            window._mapObserver = null;
+                        }
                         let newSrc;
                         if (query.startsWith('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2716.9052598693493!2d139.54928662500606!3d35.31785059969351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601845c24760efcd%3A0x57b591a8af3a433!2z44Os44OH44Kj44O844K544Kk44OzIOODm-ODr-OCpOODiOODm-ODhuODqw!5e1!3m2!1sja!2sjp!4v1752052923352!5m2!1sja!2sjp')) {
                             newSrc = query; // Use embed URL directly
                         } else {
-                            newSrc = `https://maps.google.com/maps?q=$${encodeURIComponent(query)}&t=&z=16&ie=UTF8&iwloc=&output=embed`; // Otherwise, encode the query
+                            newSrc = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&t=&z=16&ie=UTF8&iwloc=&output=embed`; // Otherwise, encode the query
                         }
                         mapIframe.src = newSrc;
                     }
@@ -1963,14 +1652,6 @@
         }
 
         function initializeLibraries() {
-            // AOS
-            try {
-                if (typeof AOS !== 'undefined' && !window.aosInitialized) {
-                    AOS.init({ duration: 800, easing: 'ease-out-quart', once: true });
-                    window.aosInitialized = true;
-                }
-            } catch (e) { console.error("AOS initialization failed:", e); }
-
             // Swiper Carousel (Reviews)
             try {
                 if (typeof Swiper !== 'undefined' && !window._reviewsSwiperInitialized && document.querySelector('.reviews-carousel')) {
@@ -1978,7 +1659,6 @@
                     new Swiper('.reviews-carousel', {
                         slidesPerView: 1,
                         spaceBetween: 30,
-                        // loop: true, // Commented out as it can cause issues with a single slide
                         autoplay: {
                             delay: 5000,
                             disableOnInteraction: false,
@@ -1995,135 +1675,9 @@
                 }
             } catch (e) { console.error("Reviews Swiper failed to initialize:", e); }
 
-            // LightGallery for Rooms
-            try {
-                if (typeof Swiper !== 'undefined' && !window._igSwiperInitialized && document.getElementById('instagram-swiper')) {
-                    window._igSwiperInitialized = true;
-                    // Function to wait for the Instagram embed script to load
-                    const waitForInstagramEmbed = (callback) => {
-                        if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === 'function') {
-                            callback();
-                        } else {
-                            setTimeout(() => waitForInstagramEmbed(callback), 100);
-                        }
-                    };
-
-                    waitForInstagramEmbed(() => {
-                        const swiper = new Swiper('#instagram-swiper', {
-                            // Basic settings
-                            slidesPerView: 1,
-                            spaceBetween: 30,
-                            loop: true,
-                            
-                            // Responsive settings
-                            breakpoints: {
-                                768: {
-                                    slidesPerView: 2,
-                                    spaceBetween: 20
-                                },
-                                1024: {
-                                    slidesPerView: 3,
-                                    spaceBetween: 30
-                                }
-                            },
-                            
-                            // Navigation
-                            navigation: {
-                                nextEl: '.swiper-button-next',
-                                prevEl: '.swiper-button-prev',
-                            },
-                            
-                            // Pagination
-                            pagination: {
-                                el: '.swiper-pagination',
-                                clickable: true,
-                            },
-                            
-                            // Other settings
-                            autoplay: {
-                                delay: 5000,
-                                disableOnInteraction: false,
-                            }
-                        });
-                        
-                        // Process Instagram embeds after Swiper initialization
-                        swiper.on('init', function() {
-                            window.instgrm.Embeds.process();
-                        });
-                        swiper.on('slideChange', function() {
-                            window.instgrm.Embeds.process();
-                        });
-
-                        // Error handling
-                        window.addEventListener('error', function(e) {
-                            console.log('An error occurred:', e.message);
-                        });
-                    });
-                }
-            } catch (e) { console.error("Instagram Swiper failed to initialize:", e); }
-
-            // Re-process Instagram embeds after Swiper initialization (fallback)
+            // Re-process Instagram embeds if present
             if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === 'function') {
                 window.instgrm.Embeds.process();
-            }
-
-            // LightGallery for Rooms
-            if (typeof lightGallery !== 'undefined' && !window._roomTriggersInitialized) {
-                window._roomTriggersInitialized = true;
-                const galleryTriggers = document.querySelectorAll('.gallery-trigger');
-                galleryTriggers.forEach(trigger => {
-                    trigger.addEventListener('click', () => {
-                        const room = trigger.dataset.room;
-                        let items = [];
-                        switch (room) {
-                            case 'a':
-                                items = [
-                                    { src: 'images/opt/room-a.webp', thumb: 'images/opt/room-a.webp', subHtml: '<h4>Room A</h4>' }
-                                ];
-                                break;
-                            case 'b':
-                                items = [
-                                    { src: 'images/opt/room-b.webp', thumb: 'images/opt/room-b.webp', subHtml: '<h4>Room B</h4>' }
-                                ];
-                                break;
-                            case 'c':
-                                items = [
-                                    { src: 'images/opt/room-c.webp', thumb: 'images/opt/room-c.webp', subHtml: '<h4>Room C</h4>' }
-                                ];
-                                break;
-                            case 'd':
-                                items = [
-                                    { src: 'images/opt/room-d.webp', thumb: 'images/opt/room-d.webp', subHtml: '<h4>Room D</h4>' }
-                                ];
-                                break;
-                        }
-
-                        const galleryContainer = document.createElement('div');
-                        
-                        const dynamicGallery = lightGallery(galleryContainer, {
-                            dynamic: true,
-                            plugins: [lgZoom, lgThumbnail],
-                            dynamicEl: items,
-                            download: false,
-                            mobileSettings: {
-                                controls: true,
-                                showCloseIcon: true,
-                                download: false,
-                            }
-                        });
-                        dynamicGallery.openGallery();
-                    });
-                });
-            }
-
-            // LightGallery for Travel Album
-            const albumGalleryEl = document.getElementById('lightgallery');
-            if (typeof lightGallery !== 'undefined' && albumGalleryEl && !window._albumGalleryInitialized) {
-                window._albumGalleryInitialized = true;
-                lightGallery(albumGalleryEl, {
-                    selector: '.gallery-item',
-                    download: false
-                });
             }
         }
 
@@ -2131,63 +1685,6 @@
         document.addEventListener('DOMContentLoaded', initializeApp);
         document.addEventListener('DOMContentLoaded', initializeLibraries);
         window.addEventListener('load', initializeLibraries);
-
-        // Mobile touch support for review images
-        function initializeMobileImageClicks() {
-            const reviewImages = document.querySelectorAll('.review-image-slide img');
-            reviewImages.forEach(img => {
-                // Add touch support for mobile devices
-                img.addEventListener('touchend', function(e) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    openReviewLightbox(this.src);
-                });
-                
-                // Also add click support for desktop
-                img.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    openReviewLightbox(this.src);
-                });
-                
-                // Make images more touch-friendly
-                img.style.cursor = 'pointer';
-                img.style.touchAction = 'manipulation';
-            });
-        }
-
-        // Initialize mobile touches after DOM is loaded
-        document.addEventListener('DOMContentLoaded', function() {
-            setTimeout(initializeMobileImageClicks, 100);
-        });
-
-        // Floor Guide Functions
-        function openFloorGuide() {
-            const lightbox = document.getElementById('floorGuideLightbox');
-            if (lightbox) {
-                const img = lightbox.querySelector('img[data-src]');
-                if (img && !img.getAttribute('src')) {
-                    img.src = img.dataset.src;
-                }
-                lightbox.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            }
-        }
-
-        function closeFloorGuide() {
-            const lightbox = document.getElementById('floorGuideLightbox');
-            if (lightbox) {
-                lightbox.classList.remove('active');
-                document.body.style.overflow = '';
-            }
-        }
-
-        // Keyboard support for floor guide
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                closeFloorGuide();
-            }
-        });
         
         // TikTokスライダー機能
         let currentSlideIndex = 0;

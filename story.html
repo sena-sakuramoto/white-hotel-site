@@ -16,8 +16,11 @@
     <meta name="description" content="ホワイトホテル鎌倉の再生プロジェクトと、お客様の滞在が未来に繋がる物語。オーナー様の想いを受け止め、若手建築家チームが空間と運営をお預かりする宿の歩みをご紹介します。">
     <link rel="canonical" href="https://whitehotel-kamakura.jp/story.html">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="stylesheet" href="style.css?v=20260721-4">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261213-1">
     <style>
         body {
             background-color: var(--bg-offwhite);
@@ -245,7 +248,8 @@
             cursor: pointer;
             border-bottom: 1px solid rgba(221,153,70,.7);
         }
-        .story-page-button i { margin: 0 .55rem; }
+        .story-page-button i,
+        .story-page-button svg { margin: 0 .55rem; vertical-align: -0.14em; }
         .story-page-button:hover { color: var(--primary-color); }
         .story-page-button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
         .back-link { display: block; text-align: center; margin-top: 2.4rem; color: var(--primary-color); text-decoration: none; }
@@ -627,8 +631,8 @@
                 </div>
             </div>
             <nav class="story-pagination desktop-flip-pagination" aria-label="物語の章へ移動" hidden>
-                <button class="story-page-button desktop-flip-prev" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>表紙</span></button>
-                <button class="story-page-button desktop-flip-next" type="button"><span>第1章</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                <button class="story-page-button desktop-flip-prev" type="button"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg><span>表紙</span></button>
+                <button class="story-page-button desktop-flip-next" type="button"><span>第1章</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
             </nav>
         </section>
         <section class="story-view" id="storyCover" aria-label="物語の表紙">
@@ -673,8 +677,8 @@
                 <span class="page-number">— 2 —</span>
             </div>
             <nav class="story-pagination" aria-label="物語のページ移動">
-                <button class="story-page-button" type="button" data-story-target="storyCover"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>表紙</button>
-                <button class="story-page-button" type="button" data-story-target="chapter1">第1章<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                <button class="story-page-button" type="button" data-story-target="storyCover"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>表紙</button>
+                <button class="story-page-button" type="button" data-story-target="chapter1">第1章<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
             </nav>
         </section>
 
@@ -713,16 +717,14 @@
                 <span class="page-number">— 1 —</span>
             </div>
             <nav class="story-pagination" aria-label="物語のページ移動">
-                <button class="story-page-button" type="button" data-story-target="chapter2"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>第2章</button>
-                <button class="story-page-button" type="button" data-story-target="storyCover">表紙<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                <button class="story-page-button" type="button" data-story-target="chapter2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>第2章</button>
+                <button class="story-page-button" type="button" data-story-target="storyCover">表紙<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
             </nav>
         </section>
 
         <a href="index.html" class="back-link">← ホームに戻る</a>
     </main>
 
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="assets/js/page-flip.browser.js"></script>
     <script>
         // ヘッダーの透明化とスクロール時の表示/非表示
         const header = document.getElementById('header');
@@ -945,7 +947,11 @@
             updateDesktopNavigation();
         };
         window.addEventListener('load', () => {
-            window.setTimeout(initializeDesktopFlipbook, 80);
+            if (!window.matchMedia('(min-width: 901px)').matches) return;
+            const script = document.createElement('script');
+            script.src = 'assets/js/page-flip.browser.js';
+            script.onload = () => window.setTimeout(initializeDesktopFlipbook, 40);
+            document.body.appendChild(script);
         }, { once: true });
 
         const storyViews = document.querySelectorAll('.story-view');
@@ -1103,12 +1109,6 @@
             }));
         });
 
-        // AOS初期化
-        try {
-            if (typeof AOS !== 'undefined') {
-                AOS.init({ duration: 800, easing: 'ease-out-quart', once: true });
-            }
-        } catch (e) { console.error("AOS initialization failed:", e); }
     </script>
 </body>
 </html>

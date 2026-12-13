@@ -7,7 +7,11 @@
     <meta name="description" content="White Hotel Kamakuraのウェブサイト利用規約です。サービス利用条件、禁止事項、免責事項などを定めています。">
     <link rel="canonical" href="https://whitehotel-kamakura.jp/terms.html">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="stylesheet" href="style.css?v=20260721-4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261213-1">
     <style>
         body {
             background-color: var(--bg-offwhite);
@@ -175,7 +179,6 @@
         <a href="index.html" class="back-link">← ホームに戻る</a>
     </main>
 
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script>
         // ヘッダーの透明化とスクロール時の表示/非表示
         const header = document.getElementById('header');
@@ -207,13 +210,6 @@
             document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
         };
         mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-
-        // AOS初期化
-        try {
-            if (typeof AOS !== 'undefined') {
-                AOS.init({ duration: 800, easing: 'ease-out-quart', once: true });
-            }
-        } catch (e) { console.error("AOS initialization failed:", e); }
     </script>
 </body>
 </html>
