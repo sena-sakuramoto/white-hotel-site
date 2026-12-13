@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>アートフラワーショップ花木秀 | ホワイトホテル鎌倉1階の花屋</title>
     <meta name="description" content="鎌倉駅徒歩2分、ホワイトホテル鎌倉1階の花屋「アートフラワーショップ花木秀」。生花、フラワーアレンジメント、ドライフラワー、造花、花手水を取り扱っています。">
@@ -14,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
     <style>
         .flower-page{padding:120px 0 70px;background:#faf8f4;min-height:100vh}.flower-hero,.flower-block{max-width:960px;margin:0 auto;padding:0 24px}.flower-hero{text-align:center}.flower-kicker{letter-spacing:.16em;color:#6f8063;font-weight:700}.flower-hero h1{font-size:clamp(2rem,6vw,3.5rem);margin:.6rem 0 1rem}.flower-lead{font-size:1.08rem;line-height:2;color:#555}.flower-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:40px 0 18px}.flower-gallery img{width:100%;height:340px;object-fit:cover;border-radius:14px}.flower-product-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start;margin:0 0 40px}.flower-product-gallery figure{margin:0;aspect-ratio:17/12;overflow:hidden;border-radius:14px}.flower-product-gallery img{display:block;width:100%;height:100%;object-fit:cover}.flower-block{background:#fff;border-radius:16px;padding:32px;margin-top:24px}.flower-block h2{margin-top:0}.flower-info{display:grid;grid-template-columns:10rem 1fr;gap:12px 24px}.flower-info dt{font-weight:700}.flower-info dd{margin:0}.flower-back{display:inline-block;margin-top:30px;color:#5b6d52}@media(max-width:600px){.flower-product-gallery{grid-template-columns:1fr}.flower-info{grid-template-columns:1fr;gap:5px}.flower-info dd{margin-bottom:14px}.mobile-menu .mobile-nav-link{padding-left:.75rem;padding-right:.75rem;text-align:center;line-height:1.5;white-space:normal;overflow-wrap:anywhere}}
     </style>
@@ -33,7 +35,7 @@
                     <a href="story.html" class="nav-link">物語</a>
                     <a href="flower-shop.html" class="nav-link" aria-current="page">花屋</a>
                     <a href="blog.html" class="nav-link">ブログ</a>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Booking.comで空室・料金を確認する</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Booking.comで空室・料金を確認する</a>
                 </nav>
                 <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="メニューを開閉する" aria-controls="mobileMenu" aria-expanded="false">
                     <span></span>
@@ -53,13 +55,13 @@
         <a href="story.html" class="mobile-nav-link">物語</a>
         <a href="flower-shop.html" class="mobile-nav-link" aria-current="page">花屋</a>
         <a href="blog.html" class="mobile-nav-link">ブログ</a>
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
     </div>
 
     <main class="flower-page">
         <section class="flower-hero">
             <p class="flower-kicker">ART FLOWER SHOP HANAKISHU</p>
-            <h1>アートフラワーショップ花木秀</h1>
+            <h1>アートフラワーショップ<span class="keep-together">花木秀</span></h1>
             <p class="flower-lead">ホワイトホテル鎌倉の1階エントランスにある、小さなフラワーショップです。宿泊される方だけでなく、地域の方や鎌倉を訪れた方にも、どなたでもお立ち寄りいただけます。</p>
             <div class="flower-gallery">
                 <img src="images/opt/flower-shop.webp" alt="アートフラワーショップ花木秀の販売コーナー" width="960" height="720" decoding="async">
@@ -98,7 +100,7 @@
             <a class="flower-back" href="index.html">← ホームへ戻る</a>
         </section>
     </main>
-    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-2"></script>
     <script>
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');

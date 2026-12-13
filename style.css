@@ -31,8 +31,42 @@ body {
     color: var(--text-primary);
     background: var(--white);
     overflow-x: hidden;
+    line-break: strict;
+    overflow-wrap: break-word;
     /* モバイル用フォントサイズを改善 */
     font-size: 1rem;
+}
+
+.keep-together {
+    display: inline-block;
+    max-width: 100%;
+}
+
+p,
+li,
+dd,
+td,
+th,
+.faq-question span,
+.caption-description,
+.room-card-description,
+.service-card-description {
+    word-break: auto-phrase;
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+.section-title,
+.floor-guide-title,
+.service-card-title,
+.room-card-title,
+.cta-title,
+.sponsor-cta-title {
+    word-break: auto-phrase;
+    text-wrap: balance;
 }
 
 section[id] {
@@ -868,9 +902,16 @@ header.header-transparent .header-logo {
     animation: fadeInUp 1s ease 1.3s both; /* Changed animation */
     z-index: 10;
 }
+.booking-widget-box {
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+    text-align: center;
+}
 .widget-header { text-align: center; margin-bottom: 1.5rem; }
 .widget-title { font-size: 1.5rem; color: var(--text-primary); margin-bottom: 0.25rem; }
 .widget-subtitle { color: var(--text-secondary); font-size: 0.9rem; }
+.widget-subtitle--accent { color: #b56c12; font-weight: 700; font-size: 1.05rem; }
 .booking-form {
     display: grid; /* Added */
     grid-template-columns: 1fr; /* Added */
@@ -1755,10 +1796,16 @@ footer p a:hover {
         justify-content: center;
         padding-top: 70px;
     }
-    .hero h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
-    .hero-subtitle { font-size: clamp(1rem, 4vw, 1.2rem); }
+    .hero h1 { font-size: clamp(1.85rem, 7.8vw, 2.6rem); }
+    .hero-subtitle { font-size: clamp(0.98rem, 3.8vw, 1.12rem); }
     .hero-content {
         padding-top: 20px;
+    }
+    .btn {
+        padding: 0.9rem 1.4rem;
+        font-size: 0.95rem;
+        line-height: 1.4;
+        max-width: 100%;
     }
     .booking-widget {
         margin: 0 auto; /* 中央揃え */
@@ -1767,8 +1814,11 @@ footer p a:hover {
         left: auto; 
         transform: none; 
         animation: none; 
-        padding: 1.5rem;
+        padding: 1.25rem;
         margin-top: 3rem; /* Added margin-top for spacing */
+    }
+    .booking-widget-box {
+        padding: 1.25rem 1rem;
     }
     .info-bar { display: none; }
     .hero-cta-group, .cta-buttons { flex-direction: column; align-items: center; margin-bottom: 2rem; }
@@ -3125,12 +3175,81 @@ html.wh-lb-lock body {
     text-align: center;
     max-width: 88vw;
     background: rgba(0, 0, 0, 0.45);
-    padding: 5px 14px;
-    border-radius: 999px;
+    padding: 6px 14px;
+    border-radius: 16px;
     pointer-events: none;
+    white-space: normal;
+    word-break: auto-phrase;
+    text-wrap: balance;
+    line-height: 1.45;
+}
+
+/* 特定商取引法・法務情報テーブル */
+.legal-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+.legal-info-table th,
+.legal-info-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 1rem 0.75rem;
+    border-bottom: 1px solid var(--border-light);
+    line-height: 1.75;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
+}
+
+.legal-info-table th {
+    width: 11.5rem;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.legal-info-table td {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.legal-info-table tr:last-child th,
+.legal-info-table tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 640px) {
+    .legal-info-table,
+    .legal-info-table tbody,
+    .legal-info-table tr,
+    .legal-info-table th,
+    .legal-info-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .legal-info-table tr {
+        padding: 0.85rem 0;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .legal-info-table tr:last-child {
+        border-bottom: none;
+    }
+
+    .legal-info-table th {
+        border-bottom: none;
+        padding: 0 0 0.25rem;
+        white-space: normal;
+        font-size: 0.92rem;
+        color: var(--text-secondary);
+    }
+
+    .legal-info-table td {
+        border-bottom: none;
+        padding: 0;
+    }
 }
 
 @media (max-width: 640px) {

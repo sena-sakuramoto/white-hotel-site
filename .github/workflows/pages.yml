@@ -27,10 +27,41 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
         
+      - name: Build public _site allowlist
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site/assets/js _site/blog _site/documents _site/images/2026 _site/images/blog _site/movies
+          cp -a CNAME .nojekyll sitemap.xml robots.txt style.css _site/
+          for page in \
+            index.html index.en.html \
+            flower-shop.html story.html \
+            blog.html blog.en.html \
+            sponsor.html sponsor.en.html \
+            privacy.html terms.html \
+            cancellation-policy.html house-rules.html \
+            specified-commercial-transactions.html chatbot.html
+          do
+            cp -a "$page" _site/
+          done
+          cp -a blog/*.html _site/blog/
+          cp -a assets/js/page-flip.browser.js assets/js/swipe-lightbox.js _site/assets/js/
+          cp -a documents/minor_consent_form.pdf _site/documents/
+          cp -a movies/hero-video-opt.mp4 movies/hero-video-mobile.mp4 _site/movies/
+          cp -a images/opt _site/images/opt
+          cp -a images/ogp-white-hotel-kamakura.jpg "images/logo_white hotel kamakura.png" _site/images/
+          cp -a \
+            images/2026/flower-shop.jpg \
+            images/2026/story-paper-texture.jpg \
+            images/2026/story-chapter2-facade-illustration.webp \
+            images/2026/story-washi-tape.webp \
+            _site/images/2026/
+          cp -a images/blog/*.png _site/images/blog/
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
           
       - name: Deploy to GitHub Pages
         id: deployment

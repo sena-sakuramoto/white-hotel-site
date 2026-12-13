@@ -11,6 +11,8 @@
       gtag('config', 'G-6HLY44XNBP');
     </script>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>スポンサー | ホワイトホテル鎌倉</title>
     <meta name="description" content="ホワイトホテル鎌倉のスポンサーシップについて。築50年の宿を再生する若手建築家チームのプロジェクトにご協賛いただける企業様を募集しています。">
@@ -20,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
 </head>
 <body class="subpage-body sponsor-coming-soon-page">
     <div class="sponsor-coming-soon-overlay" role="status" aria-live="polite">
@@ -31,7 +33,7 @@
             <h3 class="modal-header" id="modalTitle"></h3>
             <div class="modal-body" id="modalMessage"></div>
             <div class="modal-footer" id="modalFooter">
-                <button class="btn modal-close-btn" onclick="closeModal()">閉じる</button>
+                <button type="button" class="btn modal-close-btn">閉じる</button>
             </div>
         </div>
     </div>
@@ -54,7 +56,7 @@
                     <a href="flower-shop.html" class="nav-link">花屋</a>
                     <a href="blog.html" class="nav-link">ブログ</a>
                     
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Booking.comで空室・料金を確認する</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Booking.comで空室・料金を確認する</a>
                     <div class="language-switcher">
                         <a href="/index.html" class="lang-link active">JP</a>
                         <span>/</span>
@@ -81,7 +83,7 @@
         <a href="flower-shop.html" class="mobile-nav-link">花屋</a>
         <a href="blog.html" class="mobile-nav-link">ブログ</a>
         
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
     </div>
 
     <main class="sponsor-main">
@@ -191,7 +193,7 @@
                     <div class="sponsor-block-content">
                         <p class="contact-intro">スポンサーシップにご興味をお持ちの企業様は、下記フォームよりお気軽にお問い合わせください。</p>
                         
-                        <form class="sponsor-form" id="sponsorForm" onsubmit="handleSponsorSubmit(event)">
+                        <form class="sponsor-form" id="sponsorForm" method="post" action="#">
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="companyName" class="form-label">企業名 <span class="required">*</span></label>
@@ -274,10 +276,10 @@
                         Email: <a href="mailto:white-hotel@archi-prisma.co.jp">white-hotel@archi-prisma.co.jp</a>
                     </p>
                     <p style="margin-top: 0.75rem;">
-                        運営受託者: <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener">Archi-Prisma Design works株式会社</a>
+                        運営受託者: <a href="https://archi-prisma.co.jp/" target="_blank" rel="noopener noreferrer" class="keep-together">Archi-Prisma Design works株式会社</a>
                     </p>
                     <div class="social-links">
-                        <a href="https://www.instagram.com/suz.u3n.chu/" target="_blank" class="social-link" aria-label="Instagram">
+                        <a href="https://www.instagram.com/suz.u3n.chu/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
                             <svg><use xlink:href="#icon-instagram"/></svg>
                         </a>
                     </div>
@@ -307,7 +309,7 @@
         </div>
     </footer>
 
-    <script defer src="assets/js/swipe-lightbox.js?v=20261213-1"></script>
+    <script defer src="assets/js/swipe-lightbox.js?v=20261213-2"></script>
     <script>
         // --- グローバル変数・定数 ---
         const modal = document.getElementById('customModal');
@@ -316,11 +318,24 @@
         const modalFooter = document.getElementById('modalFooter');
 
         // --- モーダル表示・非表示 ---
-        const showModal = (title, message, footerContent = '<button class="btn modal-close-btn" onclick="closeModal()">閉じる</button>') => {
+        const showModal = (title, message, footerNodes = null) => {
             if (!modal || !modalTitle || !modalMessage || !modalFooter) return;
             modalTitle.textContent = title;
-            modalMessage.innerHTML = message;
-            modalFooter.innerHTML = footerContent;
+            if (typeof message === 'string') {
+                modalMessage.innerHTML = message;
+            } else if (message instanceof Node) {
+                modalMessage.replaceChildren(message);
+            }
+            if (Array.isArray(footerNodes) && footerNodes.length > 0) {
+                modalFooter.replaceChildren(...footerNodes);
+            } else {
+                const closeBtn = document.createElement('button');
+                closeBtn.type = 'button';
+                closeBtn.className = 'btn modal-close-btn';
+                closeBtn.textContent = '閉じる';
+                closeBtn.addEventListener('click', closeModal);
+                modalFooter.replaceChildren(closeBtn);
+            }
             modal.classList.add('active');
         };
 
@@ -353,37 +368,54 @@
             // { name: "企業名", url: "https://example.com", logo: "path/to/logo.jpg" }
         ];
 
+        function isSafeAssetUrl(url) {
+            if (typeof url !== 'string') return false;
+            return /^https:\/\//i.test(url) || /^images\//i.test(url);
+        }
+
         function initializeSponsorList() {
             const sponsorGrid = document.getElementById('sponsorGrid');
             if (!sponsorGrid) return;
 
             if (sponsorList.length === 0) {
-                sponsorGrid.innerHTML = '<p style="text-align: center; color: var(--text-secondary); grid-column: 1 / -1;">現在、協賛企業様を募集中です。</p>';
+                const emptyMsg = document.createElement('p');
+                emptyMsg.style.textAlign = 'center';
+                emptyMsg.style.color = 'var(--text-secondary)';
+                emptyMsg.style.gridColumn = '1 / -1';
+                emptyMsg.textContent = '現在、協賛企業様を募集中です。';
+                sponsorGrid.replaceChildren(emptyMsg);
                 return;
             }
 
-            sponsorGrid.innerHTML = sponsorList.map(sponsor => {
-                if (sponsor.logo) {
-                    return `
-                        <div class="sponsor-item">
-                            <img src="${escapeHtml(sponsor.logo)}" alt="${escapeHtml(sponsor.name)}" class="sponsor-logo">
-                            <div class="sponsor-name">${escapeHtml(sponsor.name)}</div>
-                        </div>
-                    `;
+            const cards = sponsorList.map(sponsor => {
+                const item = document.createElement('div');
+                item.className = 'sponsor-item';
+                if (sponsor.logo && isSafeAssetUrl(sponsor.logo)) {
+                    const img = document.createElement('img');
+                    img.src = sponsor.logo;
+                    img.alt = sponsor.name || '';
+                    img.className = 'sponsor-logo';
+                    const nameEl = document.createElement('div');
+                    nameEl.className = 'sponsor-name';
+                    nameEl.textContent = sponsor.name || '';
+                    item.append(img, nameEl);
                 } else {
-                    return `
-                        <div class="sponsor-item">
-                            <div class="sponsor-text-badge">${escapeHtml(sponsor.name)}</div>
-                        </div>
-                    `;
+                    const badge = document.createElement('div');
+                    badge.className = 'sponsor-text-badge';
+                    badge.textContent = sponsor.name || '';
+                    item.appendChild(badge);
                 }
-            }).join('');
+                return item;
+            });
+            sponsorGrid.replaceChildren(...cards);
         }
 
         // スポンサーフォームの処理
         function initializeSponsorForm() {
             const form = document.getElementById('sponsorForm');
             if (!form) return;
+
+            form.addEventListener('submit', handleSponsorSubmit);
 
             // リアルタイムバリデーション
             const requiredFields = ['companyName', 'contactName', 'email', 'plan'];
@@ -488,12 +520,19 @@
                 </p>
             `;
             
-            const confirmFooter = `
-                <button class="btn btn-primary" onclick="sendSponsorEmail(${JSON.stringify(formData).replace(/"/g, '&quot;')})">送信する</button>
-                <button class="btn modal-close-btn" onclick="closeModal()">キャンセル</button>
-            `;
-            
-            showModal('お問い合わせ内容の確認', confirmMessage, confirmFooter);
+            const sendBtn = document.createElement('button');
+            sendBtn.type = 'button';
+            sendBtn.className = 'btn btn-primary';
+            sendBtn.textContent = '送信する';
+            sendBtn.addEventListener('click', () => sendSponsorEmail(formData));
+
+            const cancelBtn = document.createElement('button');
+            cancelBtn.type = 'button';
+            cancelBtn.className = 'btn modal-close-btn';
+            cancelBtn.textContent = 'キャンセル';
+            cancelBtn.addEventListener('click', closeModal);
+
+            showModal('お問い合わせ内容の確認', confirmMessage, [sendBtn, cancelBtn]);
             
             // イベント計測
             trackEvent('sponsor-submit', {

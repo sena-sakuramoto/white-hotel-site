@@ -11,6 +11,8 @@
       gtag('config', 'G-6HLY44XNBP');
     </script>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; frame-src 'self' https://www.google.com https://maps.google.com https://www.tiktok.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>この宿の物語 | ホワイトホテル鎌倉</title>
     <meta name="description" content="ホワイトホテル鎌倉の再生プロジェクトと、お客様の滞在が未来に繋がる物語。オーナー様の想いを受け止め、若手建築家チームが空間と運営をお預かりする宿の歩みをご紹介します。">
@@ -20,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
-    <link rel="stylesheet" href="style.css?v=20261213-1">
+    <link rel="stylesheet" href="style.css?v=20261213-2">
     <style>
         body {
             background-color: var(--bg-offwhite);
@@ -595,7 +597,7 @@
                     <a href="story.html" class="nav-link">物語</a>
                     <a href="flower-shop.html" class="nav-link">花屋</a>
                     <a href="blog.html" class="nav-link">ブログ</a>
-                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="nav-cta">Booking.comで空室・料金を確認する</a>
+                    <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="nav-cta">Booking.comで空室・料金を確認する</a>
                 </nav>
                 <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="メニューを開閉する">
                     <span></span>
@@ -607,15 +609,15 @@
     </header>
 
     <div class="mobile-menu" id="mobileMenu">
-        <a href="#home" class="mobile-nav-link">ホーム</a>
-        <a href="#rooms" class="mobile-nav-link">お部屋</a>
-        <a href="#location" class="mobile-nav-link">アクセス</a>
-        <a href="#reviews" class="mobile-nav-link">みんなの声</a>
-        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a href="index.html#home" class="mobile-nav-link">ホーム</a>
+        <a href="index.html#rooms" class="mobile-nav-link">お部屋</a>
+        <a href="index.html#location" class="mobile-nav-link">アクセス</a>
+        <a href="index.html#reviews" class="mobile-nav-link">みんなの声</a>
+        <a href="index.html#faq" class="mobile-nav-link">FAQ</a>
         <a href="story.html" class="mobile-nav-link">物語</a>
         <a href="flower-shop.html" class="mobile-nav-link">花屋</a>
         <a href="blog.html" class="mobile-nav-link">ブログ</a>
-        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
+        <a href="https://www.booking.com/hotel/jp/howaitohoterulian-cang.ja.html" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Booking.comで空室・料金を確認する</a>
     </div>
 
     <main class="story-reader-shell">
