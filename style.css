@@ -1512,6 +1512,45 @@ select.form-input {
     }
 }
 
+/* トップページのお知らせ・許可番号 */
+.hotel-news {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+.hotel-news-inner {
+    max-width: 900px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1.2rem 0;
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    gap: 0.25rem 1.6rem;
+    align-items: center;
+}
+.hotel-news h2 {
+    border-left: 3px solid var(--primary-color);
+    padding-left: 0.8rem;
+    font-size: 1.05rem;
+}
+.hotel-news time { font-size: 0.93rem; color: var(--secondary-color); }
+.hotel-news a {
+    color: var(--text-primary);
+    text-decoration-color: var(--primary-color);
+    text-underline-offset: 0.3em;
+    padding: 0.5rem 0;
+    font-weight: 700;
+}
+.hotel-news a:hover, .hotel-news a:focus-visible { color: #8e540d; }
+.hotel-news a span { color: #8e540d; white-space: nowrap; }
+footer .hotel-license { font-size: 0.95rem; margin-top: 0.35rem; }
+#lodging-license { scroll-margin-top: 7rem; }
+#lodging-license:target { background: var(--bg-offwhite); }
+
+@media (max-width: 700px) {
+    .hotel-news-inner { grid-template-columns: auto 1fr; gap: 0.25rem 1rem; padding: 1rem 0; }
+    .hotel-news a { grid-column: 1 / -1; }
+}
+
 /* 動画ギャラリー */
 .video-gallery-section { padding: 6rem 0; background: var(--bg-light); }
 .video-gallery-container {
